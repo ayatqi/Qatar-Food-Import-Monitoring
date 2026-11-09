@@ -43,6 +43,11 @@ dataset/
   mappings/
     country_mapping.csv          spelling variants -> standard country name
     food_groups.csv              HS chapter -> food group
+  prepared/                      written by Sections 3-4 of the notebook
+    group_month.csv              one row per food group and month (17 groups x 146 months)
+    group_country_month.csv      one row per food group, country and month
+    watch_list_eda.csv           first monitoring ranking (Section 4.10)
+figures/                         EDA figures (Figures 1-7) for the report and slides
 qataImports-draft.ipynb          main notebook
 requirements.txt
 ```

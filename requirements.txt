@@ -3,7 +3,8 @@ pandas==3.0.5
 numpy==2.5.2
 matplotlib==3.11.1
 scikit-learn==1.9.0
+scipy==1.18.1
+statsmodels==0.15.0
 ipykernel
-# Add when Sections 6-7 use them (pin the installed version):
+# Add when Section 6 uses it (pin the installed version):
 # xgboost
-# statsmodels
