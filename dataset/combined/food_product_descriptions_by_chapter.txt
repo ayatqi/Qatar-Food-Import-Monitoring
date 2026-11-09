@@ -1,0 +1,1261 @@
+Most Common Product Descriptions by HS Chapter
+=======================================================
+
+HS Chapter: 01
+------------------------------
+Live Horses For Sport: 495 records
+Live Sheep Pure-Bred Breeding Animals: 396 records
+Live Ornamental Birds: 309 records
+Live Birds Of Prey: 232 records
+Live Sheep Other Breed: 175 records
+Camels And Other Camelids (Camelidae): 173 records
+"Camels For domestic competitions and racing
+": 146 records
+Live Horses Arabic Origin: 137 records
+Live Pure-Bred Breeding Animals: 131 records
+Live Bovine Animals, Pure Bred Breeding Animals: 121 records
+
+HS Chapter: 02
+------------------------------
+Meat Of Bovine Animals, Boneless, Fresh Or Chilled: 1,144 records
+Meat Of Bovine Animals, Mince: 1,081 records
+Poultry, Cuts And Offal, Frozen: 1,038 records
+Poultry, Not Cut In Pieces, Frozen: 941 records
+Carcasses And Half Carcasses Of Sheep, Fresh Or Chilled: 837 records
+Carcasses And Half Carcasses Of Lamb, Fresh Or Chilled: 776 records
+Meat Of Bovine Animals, Cuts With Bone In, Fresh Or Chilled: 737 records
+Meat Of Bovine Animals Other Types, Frozen: 624 records
+Meat Of Bovine Animals, Carcasses And Half Carcasses, Fresh Or Chilled: 514 records
+Meat Of Bovine Animals, Cuts With Bone In, Frozen: 493 records
+
+HS Chapter: 03
+------------------------------
+Other Shrimps And Prawns: 616 records
+#NAME?: 613 records
+Oysters,Live Fresh Or Chilled: 546 records
+Tolipia Fish, Oreochromis: 364 records
+Lobsters (Homarus Spp), Whether In Shell Or Not, Frozen: 352 records
+Catfish (Pangasius Spp., Silurus Spp., Clarias Spp., Ictalurus Spp.): 349 records
+Cold-Water Shrimps And Prawns (Pandalus Spp., Crangon Crangon): 334 records
+Mackerel (King Fish, Soitted Soabusg Macherel): 326 records
+Plaice (Pleuronectes Platessa): 263 records
+Sardines (Sardina Pilchardus, Sardinops Spp.), Sardinella (Sardinella Spp.), Brisling Or Sprats (Sprattus Sprattus): 243 records
+
+HS Chapter: 04
+------------------------------
+Processed Cheese, Not Grated Or Powdered: 1,607 records
+Cheese, Solid Or Semi-Solid Cheese: 1,398 records
+Fresh Cheese (Including Whey Cheese), Not Fermented, And Curd: 1,362 records
+Natural Honey: 1,128 records
+Of Fowls Of The Specises Gallus Domesticus: 1,093 records
+Concentrated, Milk: 1,051 records
+Milk & Cream, For Industrial Purposes: 961 records
+Other Butter: 882 records
+Fresh Fermented Cream Cheese: 869 records
+Concentrated, Cream: 803 records
+
+HS Chapter: 05
+------------------------------
+Animal Guts: 65 records
+Other Animal Stomach Products: 64 records
+Bovine Semen: 52 records
+Other Inedible Animal Products: 40 records
+Dead Animals Of Chapter 3 (Dead Sea Animals): 14 records
+Animal Stomachs: 13 records
+Other Animal Products, Enedible.: 12 records
+Animals Blood , Other Dead Animals And Inedible Meat , Offal And Limbs: 8 records
+Ambergris, Castoreum, Civet & Musk Catharides Bile, Whether Or Not Dried: 7 records
+Other Such Materials: 7 records
+
+HS Chapter: 06
+------------------------------
+Fresh Roses: 1,771 records
+Ornamental Shrubs: 556 records
+Other Grafted Plants And Roots: 434 records
+Roses, Grafted Or Not: 369 records
+Palm Tree Seedling: 244 records
+Fresh Branches And Fresh Plant Leaves Suitable For Bouquets Or For Ornamental Purposes: 225 records
+Orchids: 206 records
+Carnations: 199 records
+Chrysanthemums: 181 records
+Lillies (Lilium Spp.): 160 records
+
+HS Chapter: 07
+------------------------------
+Leeks & Other Alliaceous Vegetables, Fresh Or Chilled: 1,468 records
+Fruits Of The Genus Capsicum Or Of The Genus Pimenta: 1,224 records
+Onions For Food(Green Or Dry Rind): 1,201 records
+Tomatoes, Fresh Or Chilled: 1,181 records
+Cabbage Lettuce (Head Lettuce): 1,177 records
+Carrots And Turnips, Fresh Or Chilled: 1,029 records
+Other Vegetables (Uncooked Or Cooked By Steaming Or Boiling In Water), Frozen: 897 records
+Pumpkins, Squash And Gourds (Cucurbita Spp.): 820 records
+Seed Potatoes: 813 records
+Potatoes, Fresh Or Chilled: 685 records
+
+HS Chapter: 08
+------------------------------
+Apples, Fresh: 1,909 records
+Grapefruit Fresh: 1,308 records
+Mangoes Fresh: 1,064 records
+Grapes, Fresh: 946 records
+Strawberries Fresh: 922 records
+Avocados, Fresh Or Dried: 918 records
+Fresh Figs: 912 records
+Watermelons: 881 records
+Oranges, Fresh Or Dried: 849 records
+Bananas, Including Plantains, Dried: 765 records
+
+HS Chapter: 09
+------------------------------
+Roasted Coffee, Not Decaffeinated (Whether Or Not Ground): 1,382 records
+Unfrosted Coffee, Not Decaffeinated: 829 records
+Teabag Not Exceeding 3 G: 791 records
+Mixtures Of Two Or More Spices: 652 records
+Thyme, Bay Leaves: 544 records
+Green Tea (Not Fermented) In Immediate Packing, 3 Kgs Or Less: 418 records
+Curry: 391 records
+Other Spices: 367 records
+Black Tea (Fermented) In Other Packing: 358 records
+Cardamoms Neither Crushed Nor Ground: 332 records
+
+HS Chapter: 10
+------------------------------
+Semi Milled Or Wholly Milled Rice, Whether Or Not Polished Or Glazed: 1,164 records
+Golden Corn: 496 records
+Semi Milled or Wholly Milled Rice, Whether or Not Polished or Glazed: 165 records
+Husked (Brown) Rice: 164 records
+Normal Wheat: 122 records
+Other Milled: 121 records
+Other Cereals: 119 records
+- Quinoa (Chenopodium Quinoa): 101 records
+Seed From  Buckwheat: 87 records
+White Corn: 83 records
+
+HS Chapter: 11
+------------------------------
+Wheat Flour: 1,030 records
+Flour, Meal And Powder Of Cocunuts: 379 records
+Rolled Or Flaked Grains Of Oats: 346 records
+Maize (Corn) Starches: 322 records
+Rice Flour: 185 records
+Rolled Or Flaked Grains, Of Other Cereals Of Wheat: 147 records
+Maize (Corn) Flour: 147 records
+Wheat Gluten, Whether Or Not Dried: 113 records
+Flour And Meal Of Dried Chick Peas: 108 records
+Rolled or Flaked Grains of Oats: 102 records
+
+HS Chapter: 12
+------------------------------
+Lucerne Alfalfa Meal And Pellets: 666 records
+Aloes Wood, Sandalwood (Chips, Or Pieces), And Other Aromatic Woods: 569 records
+Straw Hay: 523 records
+Other Forage Products: 385 records
+Flours And Oils Of Soya Beans: 257 records
+Sunflower Seeds, Whether Or Not Broken: 256 records
+Camomile, Mint: 241 records
+Sesamum Seeds: 165 records
+Cucumber Seeds: 156 records
+Other Ground Nuts, Shelled, Whether Or Not Broken: 149 records
+
+HS Chapter: 13
+------------------------------
+Tahinah (Sesame Juice): 520 records
+Pectic Substances, Pectinates & Pectates: 64 records
+Mastic Gums: 41 records
+Asafetida: 32 records
+Mucilages And Thickneners, Whether Or Not Modified, Derived From Locust Beans, Locust Bean Seeds, Or Guar Seeds,: 30 records
+Other Pectic Substances: 30 records
+Frankincense: 30 records
+Tragacanth: 21 records
+Olibanum: 19 records
+Other Gums: 18 records
+
+HS Chapter: 14
+------------------------------
+Other Vegitable Products: 61 records
+Henna: 51 records
+Bamboos: 34 records
+Hard Seeds , Pips , Hulls And Nuts For Carving: 6 records
+Dried Henna: 5 records
+Other Pectic Substances: 4 records
+Osier: 4 records
+Ground Henna: 4 records
+Rattans: 3 records
+Other Henna Except Dried or Powdered: 2 records
+
+HS Chapter: 15
+------------------------------
+Virgin Olive Oil And Its Fractions: 714 records
+Maragarine, Edible Mixtures Or Preparations Of Vegitable Origin: 463 records
+Liquid Margarine: 446 records
+Vegetable Fats And Oils And Their Fractions, Partly Or Wholly Hydrogenated, Inter Esterified, Re Esterified Or Elaidinised, Whether Or Not Refined, But Not Further Prepared: 430 records
+Sunflower Seed Or Safflower Oil And Their Fractions Crude: 380 records
+Sunflower Seed Or Safflower Oil And Their Fractions, Refined, But Not Chemically Modified: 319 records
+Palm Oil And Its Fractions, Crude: 301 records
+Other Types Of Margarine: 301 records
+Maize (Corn) Oil And Its Fractions, Crude: 284 records
+Other Oils & Their Fractions, Obtained Solely From Olives, Whether Or Not Refined, But Not Chemically Modified, Including Blends Of These Oils Or Fractions With Oils Or Fractions Of Heading 1509: 263 records
+
+HS Chapter: 16
+------------------------------
+Prepared And Preserved Meat Of Fowls Of The Species Gallus Domesticus: 1,229 records
+Sausages And Similar Products Of  Of Poultry: 755 records
+Prepared Or Preserved Meat Or Meat Offal Of Turkeys: 688 records
+Canned Fish: 607 records
+Bovine, Pastrami: 588 records
+Bovine, Other In Sealed Containers: 510 records
+Tunas, Skipjack And Bonito (Sarda Spp): 493 records
+Sausages And Similar Products Of   Bovine Animals: 323 records
+Sardines, Sardinella And Brisling Or Sprats: 321 records
+Animal Food Stuft Preparation More Than 20% Percent Meat: 256 records
+
+HS Chapter: 17
+------------------------------
+Sugar Syrups Containing Added Flavoring Or Coloring Matter: 1,653 records
+Chewing Gum, Whether Or Not Sugar Coated: 684 records
+Sugar, Crystals: 677 records
+Almond Candy, Pistachio Candy And The Like: 562 records
+Toffee, Turkish Delights: 504 records
+Sugar Confectionery (Including White Chocolate), Not Containing Cocoa: 483 records
+Sugar Candies Powoder Containing Fruit Flavor: 437 records
+Fruit Jellies ,Fruit Pastes , Licorice Sugar Confectionery Form: 363 records
+Halawa Tahiniah: 359 records
+Other Sugar Products: 318 records
+
+HS Chapter: 18
+------------------------------
+Ice-Cream, Prepared, Containing Cocoa: 2,255 records
+Confectionery Products ( Sweetmeats ) With Cocoa: 2,133 records
+Chocolates, Containing Cocoa, Other: 1,451 records
+Coco Powder For Making Ice-Cream , With Cocoa: 651 records
+Coco Powder With Peptone Or Milk: 575 records
+- - - - Other: 494 records
+Cocoa Products Of Concertrated Liquid With Cocoa: 487 records
+Powder For Making Ice-Cream Containing Cocoa: 431 records
+Cocoa Products Of Concetrated Liquid With Cocoa: 411 records
+Confectionery Products (Sweetmeats) with Cocoa: 367 records
+
+HS Chapter: 19
+------------------------------
+Sweet Biscuits: 3,503 records
+Crisps (As Pop Corn, Chips And The Like ) Ready For Directly Consumption: 2,231 records
+Cake, Gateau And The Like: 1,425 records
+Ordinary Bread Of Any Kind: 1,243 records
+Waffles And Wafers: 1,228 records
+Corn Flakes And The Like: 1,198 records
+Macaroni , Vermicelli And Similer Items Like Spaghetti Or Cannelloni Stars Or Lateres In Form: 1,110 records
+Macaroni , Vermicelli And Similer Items Like Spaghetti Or Cannelloni Stares Or Lateres In Form: 1,048 records
+Infant Food With Milk Base,No Cocoa: 1,003 records
+Cereal And Flour Mixes With Fruit Flour,Cocoa Powder: 977 records
+
+HS Chapter: 20
+------------------------------
+Potatoes, Frozen & Prepared Or Preserved Nes.: 1,031 records
+Nuts Prepared Or Preserved, Mixed: 825 records
+Roasted Ground Nuts,Whether Or Not Salted: 781 records
+Tomato Paste, Prepared Or Preserved Nes.: 755 records
+Pickles ( Assorted ), Preserved By Vinegar: 739 records
+Jams, Fruit Jellies, Marmalades, Other: 703 records
+Potatoes, Not Frozen & Prepared Or Preserved Nes.: 645 records
+Olives, Not Frozen & Prepared Or Preserved Nes.: 535 records
+Other Nuts Butter.: 494 records
+Strawberry, Jams, Fruit Jellies, Marmalades: 468 records
+
+HS Chapter: 21
+------------------------------
+Homogenized Composite Food Preparations: 1,742 records
+Other Condiments: 1,661 records
+Tomato Sauce (Ketchup): 1,474 records
+Ice Cream And Other Edible Ice, Whether Or Not Containing Cocoa: 1,375 records
+Chili Sauce: 1,332 records
+Other Concentrates, Fructose: 1,326 records
+Mayonnaise: 1,000 records
+Preparations Often Referred To As Food Supplements , Based On Extracts From Plants, Fruit Concentrates, Honey, Fructose: 973 records
+Coffee Extracts, Essences And Concentrates: 964 records
+Soups And Broths And Preparations Therefore: 766 records
+
+HS Chapter: 22
+------------------------------
+Non-Aerated Beverages,Sweetened With Fruit Flavoured: 1,186 records
+Natural Mineral Waters: 1,062 records
+Beer Made From Malt: 940 records
+Nonalcoholic Beverage, Other: 862 records
+Wine, In Containers Holding 2 L Or Less: 830 records
+Sparkling Wine: 725 records
+Vinegar: 573 records
+Nonalcoholic Beverage, Cola: 558 records
+Mineral Waters Flavored Or Other Sweetened: 436 records
+Whiskies: 436 records
+
+HS Chapter: 23
+------------------------------
+Dog Or Cat Food, Put Up For Retail Sale: 1,015 records
+Concetarted Preparations For The Forage Industry: 933 records
+Other Animal Feedings: 800 records
+Poultry Food: 582 records
+Bran, Sharps & Other Residues, Of Wheat: 465 records
+Salt Stones Including Food Stuffs: 299 records
+Fish And Ornamental Bird Food: 288 records
+Oil Cake & Other Solid Residues, Whether Or Not Ground Or In The Form Of Pellets, Resulting From The Extraction Of Soya Bean Oil: 283 records
+Dog or Cat Food, Put Up for Retail Sale: 219 records
+Vegetable: 217 records
+
+HS Chapter: 24
+------------------------------
+Cigarettes Containing Tobacco: 957 records
+Tobacco,  Muasel: 198 records
+Cigars, Cheroots And Cigarillos, Containing Tobacco: 141 records
+Tobacco, Other: 99 records
+Cigarettes: 72 records
+Unmanufactured Tobacco, Not Stemmed/Stripped: 56 records
+#NAME?: 38 records
+Tobacco, Muasel: 26 records
+لفائف عادية (سجائر) محتوية على تبغ: 11 records
+- - - Cigars, Cheroots Containing Tobacco: 11 records
+
+HS Chapter: 25
+------------------------------
+Common Salt (Table Salt): 564 records
+Pebbles, Gravel, Broken Or Crushed Stone, Of A Kind Commonly Used For Concrete Aggregates, For Road Metalling Or For Railway Or Other Ballast, Shingle And Flint, Whether Or Not Heat-Treated: 384 records
+Silica Sands And Quartz Sands: 369 records
+Marble, Travertine Etc., Merely Cut, By Sawing Or Otherwise, Into Blocks Or Slabs Of A Rectangular (Including Square) Shape: 336 records
+Bentonite: 329 records
+Natural Abrasives, Natural Carnelian: 306 records
+White Cement Whether Or Not Artificially Colored: 270 records
+Gupsum: 253 records
+Steatite, Talc: 214 records
+Denatured Salt Unfit For Human Consumption: 183 records
+
+HS Chapter: 26
+------------------------------
+Iron Ores & Concentrates, Other Than Roasted Iron Pyrites, Agglomerated: 205 records
+Granulated Slag (Slag Sand) From The Manufacture Of Iron Or Steel: 138 records
+Other Slag & Ash, Including Sewweed Ash (Kelp): 114 records
+Ash And Residues, Containing Mainly Copper: 105 records
+Ash And Slag Nes, Incl. Seaweed Ash (Kelp), Other: 66 records
+Aluminum Ores & Concentrates: 45 records
+Copper Ores & Concentrates: 21 records
+Iron Ores & Concentrates, Other Than Roasted Iron Pyrites, Non Agglomerated: 18 records
+Brown Haematite Ores, Agglomerated: 15 records
+Slag, Dross (Other Than Granulated Slag), Scaling & Other Waste From The Manufacture Of Iron Or Steel: 11 records
+
+HS Chapter: 27
+------------------------------
+Petroleum Base Oils: 1,218 records
+Petroleum Products, Other: 1,083 records
+Petroleum For Gasoline Engines: 771 records
+Petroleum Products, Lubricating Preparations: 608 records
+Petroleum Products Outomatic Trsnsmission Fluids: 587 records
+Bituminous Mixtures Based On Natural Asphalt, On Natural Bitumen, On Petroleum Bitumen, On Mineral Tar Or On Mineral Tar Pitch: 527 records
+Peat (Including Peat Litter), Whether Or Not Agglomerated, For Planting: 486 records
+Petroleum Products, Hydraulic And Turbine System Oils: 474 records
+Petroleum Products For Diesel Engines: 470 records
+Other: 345 records
+
+HS Chapter: 28
+------------------------------
+Calcium Carbonate: 866 records
+Silicon Dioxide: 451 records
+Other Aluminum Oxide: 346 records
+Sodium Sulphites: 325 records
+Sodium Hypochlorite: 318 records
+Disodium Carbonate: 270 records
+Fluorides Of Aluminium: 213 records
+Calcium Chloride: 206 records
+Silicon (N.E.S.): 192 records
+Zinc Oxide: 184 records
+
+HS Chapter: 29
+------------------------------
+#NAME?: 495 records
+Other: 449 records
+Other Vitamins And Their Derivatives: 420 records
+Ethylene Glycol (Ethanediol): 304 records
+Mixed Xylene Isomers: 301 records
+Isocyanates: 278 records
+Monoethanolamine And Its Salts: 277 records
+Other, Including Natural Concentrates: 237 records
+Propan-1-Ol (Propyl Alcohol) And Propan-2-Ol (Isopropyl Alcohol): 209 records
+Methylethyl Ketone Perdioxide: 204 records
+
+HS Chapter: 30
+------------------------------
+Medical Solutions: 3,796 records
+Medicaments Containing Alkaloids, Other: 2,525 records
+Medicaments Containing Vitamins Or Provitamins, Put Up In Measured Doses Or In Forms Or Packing For Retail Sale: 1,604 records
+Medicaments Containing Antibiotics Other Than Penicillin, Streptomycin Or Their Derivatives Put Up In Measured Doses Or In Forms Or Packing For Retail Sale: 1,506 records
+Medicaments Containing Adrenal Cortical Hormones: 1,009 records
+Medicaments, Other: 914 records
+Adhesive Dressings And Other Articles Having An Adhesivc Layer: 842 records
+-- Immunological Products, Put Up In Measured Doses Or In Forms Or Packings For Retail Sale: 687 records
+Vaccines For Veterinary Medicine: 656 records
+#NAME?: 654 records
+
+HS Chapter: 31
+------------------------------
+Mineral Or Chemical Fertilizers Containing The Three Fertilizing Elements Nitrogen, Phosphorous & Potassium: 518 records
+Animal Or Vegetable Fertilizers, Whether Or Not Mixed Together Or Chemically Treated Fertilizers Produced By The Mixing Or Chemical Treatment Of Animal Or Vegetable Products: 166 records
+Potassium Chloride: 114 records
+Mineral Or Chemical Fertilizers (N.E.S.): 106 records
+Mineral or Chemical Fertilizers Containing the Three Fertilizing Elements Nitrogen, Phosphorous and Potassium: 82 records
+Mineral Or Chemical Fertilizers Containing The Two Fertilizing Elements Phosphorous & Potassium: 57 records
+Double Salts & Mixtures Of Calcium Nitrate And Ammonium Nitrate: 54 records
+Potassium Sulphate: 53 records
+Mineral Or Chemical Fertilizers, Nitrogenous (N.E.S.): 46 records
+Urea, Whether Or Not In Aqueous Solution: 40 records
+
+HS Chapter: 32
+------------------------------
+Oil Based Mastics For Glazier`S Putty: 1,705 records
+Non Aqueous Medium, Other: 1,041 records
+Non Aqueous Medium Varnish: 981 records
+Caulking Compounds Etc.Other: 810 records
+Dispersed In An Aqueous Medium, Varnish: 701 records
+Natural Varnish: 617 records
+Black: 530 records
+Fillings Mastics Are Used Toprepare Surfaces (Eg Indoor Walls)For Painting By Levelling Out Irregularitis And,If Necessrp, Filling In Cracks, Hoies Or Porous Surfaces, Paint In Applied On Them After They Have Hardened And Been Sanded: 502 records
+Natural, Other: 498 records
+Dissolved In An Aqueous Medium Varnsih: 446 records
+
+HS Chapter: 33
+------------------------------
+Skin Softening Preparations: 2,947 records
+Lip Make-Up Preparations: 2,225 records
+Perfumes, Liquid Or Solid: 2,061 records
+Preparations For Face Make-Up And Paint Make-Up: 1,885 records
+Eye Make-Up Preparations: 1,758 records
+Shampoos: 1,741 records
+Personal Deodorants And Antiperspirants, In Evaporizing Vessels: 1,640 records
+Skin Softening Preparations, Other: 1,612 records
+Personal Deodorants And Antiperspirants: 1,554 records
+Hair Oil: 1,367 records
+
+HS Chapter: 34
+------------------------------
+Cleaning Preparations Whether Or Not Containing Soap, Other: 1,365 records
+- Organic Suface- Active Products And Preparations For Washing The Skin, In The Form Of Liguid Or Cream And Put For Retail Sale, Whether Or Not Containing Soap: 1,270 records
+Organic Surface- Active Agets, Like Clorox   Etc ):: 1,246 records
+Organic Surface-Active Agents, Fluid: 1,194 records
+Household Soaps,Which May Be Coloured Or Perfumed, Abrasire Or Disinfectaant ( Like Lux And Camay Etc): 942 records
+Candles, Tapers And The Like: 879 records
+#NAME?: 870 records
+Dry-Powdered(Like Tide  Etc): 792 records
+Lubricating Preparationsfor Decreaing Friction: 698 records
+Treating Textiles ,Other: 627 records
+
+HS Chapter: 35
+------------------------------
+Adhesives Based On Rubber Or Plastics (Including Artificial Resins): 1,175 records
+Products Suitable For Use As Glues Or Adhesives Put Up For Retail Sale As Glues Or Adhesives, Not Exceeding A Net Weight Of 1 Kg: 874 records
+Untreated Starch,Borax And Starch Ethers,Other: 395 records
+Products Suitable for Use as Glues or Adhesives Put Up for Retail Sale as Glues or Adhesives, Not Exceeding a Net Weight of 1 Kilograms: 146 records
+Adhesives Based on Rubber or Plastics (Including Artificial Resins): 137 records
+Startches, Other: 135 records
+Soluble Starch (Amylogen): 90 records
+Dextrin: 83 records
+Other: 82 records
+Starch Glues: 67 records
+
+HS Chapter: 36
+------------------------------
+Prepared Explosives, Other Than Propellant Powders: 187 records
+For Festivals And Celebrations: 138 records
+Liquid Or Liquefied Gas Fuels In Containers Of A Kind Used For Filling Or Refilling Cigarette Or Similar Lighters And Of A Capacity Not Exceeding 300 Cc: 108 records
+Pyrotechnic Articles, Other: 88 records
+Percussion Or Detonating Caps; Igniters; Electric Detonators: 75 records
+Safety Fuses And Detonating Fuses: 53 records
+Ligther Flints: 50 records
+Articles Of Combustible Materials, Other: 49 records
+For Festivals and Celebrations: 19 records
+- Detonating cords: 18 records
+
+HS Chapter: 37
+------------------------------
+Processing Solutions: 483 records
+Other Plates And Film, Any Side Over 255 Mm: 221 records
+Fixers: 153 records
+X-Ray Photographic Plates: 123 records
+Cleaning Solutions: 83 records
+Developers: 71 records
+Cultural, Scientism, Agricultural, Healthy Or Educational Films: 66 records
+Instant Print Packs: 40 records
+Other Plates and Film, Any Side Over 255 Millimetres: 38 records
+Chemical Preparations, Other: 28 records
+
+HS Chapter: 38
+------------------------------
+Composite Diagnostic Or Laboratory Reagents, Other Than Those Of Heading 3002 Or 3006: 1,766 records
+Refractory Cements, Morters, Concretes And Similar Compositions, Other Than Products Of Heading 3801: 1,308 records
+Prepared Additives For Cements, Mortars Or Concretes: 1,091 records
+Other: 614 records
+Other (Containing  Carbon Tetrachloride, Bromochloromethane Or 1, 1, 1 -Trichloroethane (Methylchloroform)): 601 records
+- -Other Disinfectants: 592 records
+Non-Refractory Mortars And Concretes: 589 records
+-- Other: 563 records
+- - Disinfectants Containing Bromomithan: 519 records
+#NAME?: 505 records
+
+HS Chapter: 39
+------------------------------
+Plastic Ornamental Articles,Other: 2,158 records
+Fittings For Tubes, Pipes & Hoses (E.G. Joints, Elbows, Flanges), Of Plastics: 2,100 records
+Household Articles Of Plastics, Containers For Keeping The Ice And Foods: 1,850 records
+Plates, Sheets, Film, Foil Of Other Plastics: 1,666 records
+Self-Adhesive Plates, In Rolls Of A Width Not Exceeding 20 Cm: 1,548 records
+Other: 1,472 records
+Flexible Tubes, Pipes & Hoses Of Plastic Material, Having A Minimum Burst Pressure Of 27.6 Mpa: 1,339 records
+Stoppers, Lids, Caps & Other Closures Of Plastics: 1,331 records
+Carboys, Bottles, Flasks And Similar Articles, Of Plastics: 1,200 records
+Polyurethanes: 1,172 records
+
+HS Chapter: 40
+------------------------------
+New Pneumatic Tires, Of Rubber Of A Kind Used On Motor Cars (Including Station Wagons And Racing Cars): 2,621 records
+Washers And Seals Of Vulcanized Rubber Other Than Hard Rubber: 2,375 records
+Hoses Of Unharded Vulcanized Rubber For Transportation: 2,033 records
+New Pneumatic Tires, Of Rubber Of A Kind Used On Buses Or Lorries: 1,491 records
+Unvulcanized Rubber Plates, Sheets And Strip: 1,373 records
+Vulcanized Rubber, Other: 829 records
+Hoses Of Unharded Vulcanized Rubber Other: 770 records
+- - Of A Kind Used On Construction Or Industriah Handlig Vehicles And Machines And Having A Rim Size Not Exceeding 61 Cm: 627 records
+Other Articles Of Vulcanized Cellular Other Than Hard Rubber: 585 records
+Parts Of Equipment Of Heading No8710: 575 records
+
+HS Chapter: 41
+------------------------------
+Leather Of Animals,  Full Grain  Splits: 144 records
+Leather Of Animals, Full Grains And Full Grain Without Splits: 50 records
+Leather Of Animals, Full Grain  Splits: 33 records
+Leather of Animals, Full Grains and Full Grain Without Splits: 22 records
+Leather of Animals, Full Grain Splits: 20 records
+Bovine Or Equine Leather, Full Grains And Full Grain Splits: 16 records
+Leather Soft(Called Shamwa) (In It Self The White Leather): 14 records
+Leather Of Animals, Other: 14 records
+Overhauled Leather Or Fundamental Leaters Or (الياف) Frame Plank Let It Be Was Scraps: 12 records
+Raw Hides & Skins Of Sheep Or Lambs Pickled: 9 records
+
+HS Chapter: 42
+------------------------------
+Containers With Outer Surface Of Leather, Of Composition Leather Or Of Patent Leather: 2,084 records
+Containers With Outer Surface Of Plastic Sheeting Or Of Textile Materials: 1,439 records
+Trunks And Suitcases: 1,322 records
+Travel Goods, With Outer Surface Of Plastic Sheeting Or Of Textile Materials: 1,294 records
+Purses, Bags With Outer Surface Of Leather, Of Composition Leather Or Of Patent Leather: 1,024 records
+Travel Goods, With Outer Surface Of Leather, Of Composition Leather Or Of Patent Leather: 948 records
+Leather Belts And Bandoliers: 901 records
+Containers, Other: 872 records
+School Satchels: 802 records
+Purses, Bags With Outer Surface Of Plastic Sheeting Or Of Textile Materials: 760 records
+
+HS Chapter: 43
+------------------------------
+Men'S Outer Garments Of Fur Skins: 174 records
+Fur Garments, Other: 93 records
+Clothing Accessories, Other: 40 records
+Mink Whole Fur Skins, Tanned Or Dressed, Not Assembled: 32 records
+Lamb Fur Skins, Other: 25 records
+Men's Outer Garments of Fur Skins: 20 records
+Men'S Outer Garments Of Artificial Fur: 10 records
+Artificial Fur In The Form Of Pieces: 5 records
+Men's Outer Garments of Artificial Fur: 3 records
+Artificial Fur in the Form of Pieces: 3 records
+
+HS Chapter: 44
+------------------------------
+Other Than Coniferous Or Tropical Woods, Planed: 924 records
+Coniferous Wood, Planed: 876 records
+Doors And Their Frames And Thresholds Of Wood: 799 records
+Blockboard, Laminboard And Battenboard: 686 records
+With At Least One Outer Ply Of Tropical Wood Specified In Subheading Note 1 To This Chapter: 645 records
+Fiberboard Of Wood Of Theckness More Than 9Mm: 584 records
+(Mdf) Of A Thickness Exceeding 5 Mm But Not Exceeding 9 Mm: 562 records
+Veneer/Plywood Sheets, Planed: 561 records
+#NAME?: 548 records
+Fiberboard Of Wood Of Theckness More Than 9mm: 469 records
+
+HS Chapter: 45
+------------------------------
+Cork Spare Parts For Machinery: 146 records
+Corks And Stoppers: 96 records
+Agglomerated Cork For Refrigeration Or Preservation Agricultural Of Fish Wealth: 63 records
+Agglomerated Cork, Other: 59 records
+Agglomerated Cork Articles Stoppers: 30 records
+Cork Plates,Cubes And Sheets For Refrigeration: 12 records
+Natural Cork, Raw Or Simply Prepared: 7 records
+Articles Of Natural Cork , Other: 7 records
+Floats Of Natural Cork For Fishing Nets: 5 records
+Floats Made Of Agglomerated Cork For Fishing Nets: 5 records
+
+HS Chapter: 46
+------------------------------
+Loofah Tableware,Kitchenware And Other Houshold Articles: 364 records
+Loofah Handbage,Shopping -Bags And Suitcases: 241 records
+Loofah Baskets: 155 records
+Loofah Travelling-Bags And Suitcases: 126 records
+Basketwork, Wickerwork And Other Articles, Made Directly To Shape From Plaiting Materials Articles Of Loofah Of Bamboo: 125 records
+Other of basketwork, wickerwork articles: 94 records
+Basketwork, Wickerwork And Other Articles, Made Directly To Shape From Plaiting Materials Articles Of Loofah Of Rattan: 88 records
+Other of Basketwork, Wickerwork Articles: 64 records
+- - - Articles Of Loofah: 60 records
+Mats, Matting & Screens Of Vegetable Materials Of Bamboo: 39 records
+
+HS Chapter: 47
+------------------------------
+Unbleached Kraft Paper Or Paperboard Or Corrugated Paper Or Paperboard: 49 records
+Chemical Woodpulp, Sulfite, Non-Coniferous: 40 records
+Other Paper Or Paperboard Made Mainly Of Bleached Chemical Pulp, Not Coloured In The Mass: 33 records
+Other, Pulps of bamboo: 22 records
+Semi Bleached or Bleached Chemical Wood Pulp, Non-Coniferous: 17 records
+Pulps Of Fibrous Cellulosic Material, Chemical: 13 records
+Semi Bleached Or Bleached Chemical Wood Pulp, Coniferous: 13 records
+Semi Bleached or Bleached Chemical Wood Pulp, Coniferous: 13 records
+Paper Or Paperboard Made Mainly Of Mechanical Pulp (For Example, Newspapers, Journals And Similar Printed Matter): 10 records
+Other, Pulps of Bamboo: 6 records
+
+HS Chapter: 48
+------------------------------
+Paper Handkerchiefs, Cleansing Or Facial Tissues And Towels: 1,371 records
+Sacks And Bags, Including Cones, Of Paper Or Paperboard Other Than That Having A Base Of A Width Of 40 Cms Or More: 1,178 records
+Labels, Printed: 917 records
+Toilet Paper: 877 records
+Toilet Or Facial Tissue Stock, Towel Or Napkin Stock And Similar Paper Of A Kind Used For Household Or Sanitary Purposes,: 784 records
+Rolls, Sheets_ Trays And Dishes Of Bamboo: 773 records
+Wallpaper And Similar Wall Coverings, Consisting Of Paper Coated Or Covered, On The Face Side, Mth A Grained, Embossed, Coloured, Design-Printed Or Otherwise Decorated Layer Of Plastics: 747 records
+Paper Boxes For Perfumes Or Jewellery Or Gifts: 694 records
+Registers, Account Books, Note Books, Order Books, Receipt Books, Letter Pads, Memorandum Pads, Diaries And Similar Articles Of Paper Or Paper Board: 680 records
+Paper, Other Weights: 602 records
+
+HS Chapter: 49
+------------------------------
+School And Collegiate Books: 1,335 records
+Printed Matter For Publicity And Advertisiement: 707 records
+Commercial Catalogues And The Like: 455 records
+Printed Material, Other: 397 records
+Tickets, Other: 365 records
+Serially Numbered Card Containing Questions,Answers: 301 records
+Books,Booklets And Pamphlets In Braille Or Shorthand: 293 records
+Printed Calendar Backs With Or Without Illustrations: 275 records
+Photographs Of Tourist Scenes,Etc.: 220 records
+Magazines: 201 records
+
+HS Chapter: 50
+------------------------------
+Other Fabrics, Containing 85 % Or More By Weight Of Silk Or Of Silk Waste Other Than Noil Silk: 300 records
+Other Fabrics: 253 records
+Fabrics Of Noil Silk: 52 records
+Other Fabrics, Containing 85 Percent or More by Weight of Silk or of Silk Waste Other Than Noil Silk: 41 records
+Fabrics of Noil Silk: 10 records
+Silk Yarn & Yarn Spun From Silk Waste, Put Up For Retail Sale Silk Worm Gut: 5 records
+Raw Silk (Not Thrown): 4 records
+نسج أُخر تحتوي على 85% وزناً  أو أكثر من الحرير أو فضلاته ، عدا فضلات مشاقة الحرير: 2 records
+Silk Yarn (Other Than Yarn Spun From Silk Waste) Not Put Up For Retail Sale: 2 records
+Silk Waste (Including Cocoons Unsuitable For Reeling, Yarn Waste & Garneted Stock): 2 records
+
+HS Chapter: 51
+------------------------------
+Containing 85 % Or More By Weight Of Wool: 163 records
+Woven Fabrics Of Combed Wool For The Manufacture The Cloak(Abayas): 153 records
+Woven Fabrics Of Combed Wool, For The Manufacture The Cloak(Abayas): 101 records
+Woven Fabrics of Combed Wool, Other: 40 records
+Woven Fabrics Of Combed Wool, Other: 37 records
+Containing 85 Percent or More by Weight of Wool: 25 records
+Woven Fabrics of Combed Wool for the Manufacture the Cloak(Abayas): 23 records
+Woven Fabrics Of Horsehair: 22 records
+Woven Fabrics, for the Manufacture the Cloak(Abayas): 21 records
+Woven Fabrics of Combed Wool, for the Manufacture the Cloak(Abayas): 16 records
+
+HS Chapter: 52
+------------------------------
+Other Fabrics: 556 records
+Plain Weave: 299 records
+Plain Weave, Weighing Not More Than 100 G/M2: 252 records
+Plain Weave, Weighing More Than 100 G/M2: 101 records
+Plain Weave, Weighing Not More Than I00 G/M2: 73 records
+Plain Weave, Weighing More Than 100 G/M: 66 records
+Plain Weave, Weighing Not More Than I00 Glm2: 59 records
+Cotton, Not Carded Or Combed: 49 records
+Woven Cotton Fabrics Unbleached: 46 records
+Woven Cotton Fabrics Dyed: 43 records
+
+HS Chapter: 53
+------------------------------
+Coconut, Abaca (Manila Hemp Or Musa Textiles Nee), Ramie And Other Vegetable Textile Fibers (N.E.S.), Raw Or Processed But Not Spun, Town Oils And Waste Of These Fibers (Including Yarn Waste And Garneted Stock): 188 records
+Woven Fabrics Of Jute Unbleached: 166 records
+Woven Fabrics Of Flax, Unbleached Or Bleached: 76 records
+Woven Fabrics Of Flax, Other: 54 records
+Woven Fabrics Of Other Vegetable Textile Fibers Woven Fabrics Of Paper Yarn: 31 records
+Yarn Of Jute, Multiple (Folded) Or Cabled: 31 records
+Woven Fabrics Of Jute, Other: 19 records
+Coir Fiber, in Blocks: 19 records
+Printed: 15 records
+Yarn Of Jute, Single: 14 records
+
+HS Chapter: 54
+------------------------------
+Synthetic Filament Yarn, Dyed: 857 records
+Synthetic Filament Yarn Containing 85 % Or More By Weight Of Non-Textured Polyester Filaments: 480 records
+- Woven Fabrics Obtained From High Tenacity Yarn Of Nylon Or Other Polyamides Or Of Polyesters: 369 records
+#NAME?: 269 records
+Synthetic Filament Yarns Of Different Colours: 216 records
+Synthetic Filament Yarn Woven Fabrics Obtained From Strip Or The Like: 187 records
+Woven Fabrics Of Artificial Filament Yarn Dyed: 181 records
+Synthetic Filament Yarn, Unbleached Or Bleached: 142 records
+Synthetic Filament Yarn Printed: 140 records
+Synthetic Filament Yarn, Other: 140 records
+
+HS Chapter: 55
+------------------------------
+Woven Fabrics Mixed Mainly Or Solely With Man-Made Filaments: 373 records
+Other Woven Fabrics: 332 records
+Woven Fabrics Mixed Mainly Or Solely With Viscose Rayon Staple Fibres: 229 records
+Synthetic Staple Fibers, Of Polyesters: 220 records
+Synthetic Staple Fibers, Of Polypropylene: 192 records
+Woven Fabrics Of Polyester Staple Fibres, Plain Weave: 186 records
+Woven Fabrics Of Artificial Staple Fibers, Unbleached Or Bleached: 176 records
+Woven Fabrics Of Synthetic Staple Fibers, Unbleached Or Bleached: 151 records
+Woven Fabrics Other Woven Fabrics Of Polyester Staple Fibres: 121 records
+Woven Fabrics 3-Thread Or 4-Thread Twill, Including Cross Twill, Of Polyester Staple Fibres: 113 records
+
+HS Chapter: 56
+------------------------------
+Nonwovens, Weighing More Than 150 G/M2: 717 records
+Cotton Buds: 420 records
+Nonwovens, Weighing More Than 70 G/M2 But Not More Than 150 G/M2: 363 records
+Twine, Cordage, Rope & Cables Of Other Synthetic Fibers, Not Plaited: 311 records
+Twine, Cordage, Rope & Cables Of Abaca, Not Plated: 275 records
+Ropes For Dragging Or Lifting Weights: 265 records
+Nonwovens, Weighing More Than 70 G/M2 But Not More Than 150 G/Mz: 259 records
+Nonwovens, Weighing Not More Than 25 G/M2: 203 records
+Made Up Fishing Nets: 194 records
+Knotted Netting Of Twine, Other: 190 records
+
+HS Chapter: 57
+------------------------------
+Moquette Carpets And Rugs: 2,032 records
+Carpets Of Wool Or Fine Animal Hair: 803 records
+Machine-Made Carpets: 625 records
+Carpets Of Nylon Or Other Polyamides: 611 records
+Prayer Rugs: 287 records
+Carpets Of Other Textile Materials: 270 records
+Bed And Table Covers: 249 records
+-- Other: 226 records
+Rugs And The Like: 206 records
+- - - Carpets, rugs and moquette: 171 records
+
+HS Chapter: 58
+------------------------------
+Narrow Woven Fabrics Of Man-Made Fibres: 184 records
+Chenille Fabrics: 157 records
+Narrow Woven Fabrics Of Cotton: 134 records
+Other Weft Pile Fabrics: 130 records
+Woven Pile & Chenille Fabrics, Uncut Weft Pile Fabrics: 130 records
+Woven Pile & Chenille Fabrics For The Manufactur The Cloaks(Abayas): 98 records
+Embroidery Of Man-Made Fibres: 97 records
+Tulles And Other Net Fabrics Of Other Textile Materials: 90 records
+Warp Pile Fabrics Of Other Textile Materials: 81 records
+Tulles And Other Net Fabrics: 69 records
+
+HS Chapter: 59
+------------------------------
+Textile Products & Articles For Specific Technical Use, Other: 389 records
+Rubberized Textile Fabrics Adhesive Tape Of A Width Not Exceeding 20 Cm: 328 records
+Textile Fabrics With Polyvinyl Chloride: 316 records
+Textile Fabrics Felt&Felt-Lined Woven Fabric,Coated,Covered With Rubber,Leather Or Others,Usd For Card Clothing&Similar Fabrics Usd For Other Tech.Purp.Incl Narrow Fabrics Made Of Velvet Imprgnated With Rubber For Covering Weaving Spindles(Weaving Beams): 224 records
+Textile Fabrics Other: 205 records
+Textile Hosepiping For Fire-Fighting: 155 records
+Textiles Fabrics Coated With Tar,Bitumen Or Similar Article Of Used Kinds For Preparation Goods And Tixtites Covers: 153 records
+With Polyurethane: 152 records
+Straining Cloth Of A Kind Used In Oil Presses Or The Like,Including That Of Human Hair: 135 records
+Textile Products and Articles for Specific Technical Use, Other: 124 records
+
+HS Chapter: 60
+------------------------------
+Pile Fabrics, Knitted Or Crocheted,  Of Synthetic Fibres: 251 records
+Pile Fabrics, Knitted Or Crocheted, Dyed: 158 records
+Pile Fabrics, Knitted Or Crocheted Of Man-Made Fibres: 145 records
+Pile Fabrics, Knitted Or Crocheted, Bleached Or Unbleached: 144 records
+Pile Fabrics, Knitted Or Crocheted " Long Pile " Fabrics: 130 records
+Knitted: 121 records
+Pile Fabrics, Knitted Or Crocheted, Of Yarns Of Different Colours: 107 records
+Pile Fabrics, Knitted Or Crocheted Of Other Textile Materials: 103 records
+Pile Fabrics, Knitted Or Crocheted Of Yarns Of Different Colours: 92 records
+Pile Fabrics, Knitted Or Crocheted Of Cotton: 88 records
+
+HS Chapter: 61
+------------------------------
+T-Shirts, Singlets, Tank Tops Of Cotton: 2,968 records
+T-Shirts, Singlets, Tank Tops Of Other Textile Materials: 2,168 records
+Jerseys, Pullovers, Cardigans, Waistcoats And Similar Articles,Knitted Or Crocheted Of Cotton: 1,745 records
+Babies' Garments Of Cotton: 1,665 records
+Pullovers Of Man-Made Fibres: 1,395 records
+Men'S Or Boys' Shirts, Knitted Or Crocheted,  Of Cotton: 1,336 records
+Women'S Or Girls' Skirts Of Cotton: 1,252 records
+Men'S Or Boys' Blazers Of Cotton: 1,223 records
+Women'S Or Girls' Jackets Of Cotton: 1,212 records
+Women'S Or Girls' Jackets Of Synthetic Fibres: 1,205 records
+
+HS Chapter: 62
+------------------------------
+Women'S Or Girls' Jackets Of Synthetic Fibres: 2,745 records
+Men'S Or Boys' Shirts Of Cotton: 2,609 records
+Men'S Or Boys' Shirts Of Man - Made Fibres: 1,984 records
+Women'S Or Girls' Jackets ' Of Other Textile Materials ': 1,852 records
+Women'S Or Girls' Jackets Of Cotton: 1,702 records
+Men'S Or Boys' Trousers Of Cotton: 1,672 records
+Brassieres: 1,570 records
+Women'S Or Girls' Trousers, Of Cotton: 1,496 records
+Articles Of Apparel ' Of Other Textile Materials ': 1,352 records
+Women'S Or Girls' Track Suits ' Of Other Textile Materials ': 1,319 records
+
+HS Chapter: 63
+------------------------------
+Curtains And Drapes: 807 records
+Bed Linen Of Cotton: 757 records
+Table Linen Of Cotton: 748 records
+Toilet Linen And Kitchen Linen, Of Terry Fabrics, Cotton: 725 records
+Face Masks, Other: 672 records
+Ordinary Towels And Bath Towels, Of Cotton: 587 records
+Pillow Cases: 563 records
+Bed Linen: 561 records
+Masks Of A Kind Used By Surgeons And Other Similar Face Masks: 512 records
+Blankets (Other Than Electric Blankets) And Traveling Rugs Of Synthetic Fibers: 474 records
+
+HS Chapter: 64
+------------------------------
+Footwear, Other: 1,576 records
+Sports Footwear, With Outer Soles Of Rubber/Plastic (Basketball Shoes And The Like): 1,546 records
+Snowboard Boots For Male: 1,452 records
+Other Footwear With Outer Soles Of Leather: 1,152 records
+Shoes Cover The Ankle: 1,123 records
+Snowboard Boots For Female: 1,098 records
+Cross Country Ski Footwear For Male: 1,026 records
+Outer Soles, Other: 1,014 records
+Ski-Boots For Female: 999 records
+Ski-Boots For Male: 916 records
+
+HS Chapter: 65
+------------------------------
+Skulcaps (Taqias): 471 records
+Headgearfor Sporting Activities: 397 records
+Ordinary Foil (Ghutra): 390 records
+Embroidered Headgear (Shimagh): 342 records
+Hats & Other Headgear, Plaited Or Made By Assembling Strips Of Any Material: 300 records
+Other Of Hats And  Headgear, Knitted Or Crocheted, Whether Or Not Lined Or Trimmed: 277 records
+Construction Worker'S Helmets: 235 records
+Ghuttra, Embroidered Or Not Embeoidered (Head Masar): 160 records
+Headgear Of Other Materials: 159 records
+Other of Hats and Headgear, Knitted or Crocheted, Whether or Not Lined or Trimmed: 127 records
+
+HS Chapter: 66
+------------------------------
+Garden Or Similar Umbrellas: 282 records
+Umbrella Frames, Including Frames Mounted On Shafts (Sticks): 91 records
+Umbrellas, Having A Telescopic Shaft: 58 records
+Umbrellas, Other: 35 records
+Garden Umbrellas with a Column for Installation: 25 records
+Walking-Sticks: 16 records
+Umbrellas with Crutches: 14 records
+Umbrellas of Textile Material with Stabilizing Columns with No Sides (Not Tents): 14 records
+Umbrellas, Having a Telescopic Shaft: 12 records
+Umbrella Parts, Other: 10 records
+
+HS Chapter: 67
+------------------------------
+Flowers Of Plastics: 218 records
+Flowers Of Other Materials: 162 records
+Complete Wigs: 160 records
+Flowers Of Textiles: 136 records
+Wigs Of Human Hair: 107 records
+Flowers Of Metal Foils: 65 records
+Wigs Of Other Materials: 62 records
+Human Hair, Other: 33 records
+Flowers of Plastics: 26 records
+Wigs of Human Hair: 26 records
+
+HS Chapter: 68
+------------------------------
+Marble, Travertine And Alabaster: 1,707 records
+Granite: 1,192 records
+Slag Wool, Rock Wool And Similar Mineral Wools (Including Intermixtures Thereof), In Bulk, Sheets Or Rolls: 984 records
+Articles Of Asphalt In Rolls: 970 records
+Other Stone: 931 records
+Tiles, Cubes And Similar Articles, Whether Or Not Rectangular (Including Square), The Largest Surface Area Of Which Is Capable Of Being Enclosed In A Square The Side Of Which Is Less Than 7 Cm., Artificially Colored Granules, Chippings And Powder: 808 records
+Other Stane: 723 records
+Various Materials Of Other Agglomerated Abrasives Or Of Ceramics: 713 records
+Articles Of Plaster Or Of Compositions Based On Plaster , Faced Or Reinforced With Paper Or Paperboard Only: 685 records
+Articles Such As Steps,Cornices Pediments,Balustrades,Corbels And Supports ,Door Or Window Frams And Lintels Thresholds; Mantelpieces ; Window Sills ; Door Steps; To Mbstones;Boundary Stones And Milestones,Bollards;Panoramic Indicators And The Like: 673 records
+
+HS Chapter: 69
+------------------------------
+Ceramic Sinks Of Porcelain Or China: 1,907 records
+Tableware And Kitchenware Of Porcelain Or China: 1,875 records
+Ceramic Tableware, Kitchenware, Other Household Articles And Toilet Articles, Other Than Of Porcelain Or China: 1,088 records
+Tiles, Cubes And Similar Articles, Whether Or Not Rectangular, The Largest Surface Area Of Which Is Capable Of Being Enclosed In A Square The Side Of Which Is Less Than 7 Cm: 877 records
+Unglazed Ceramic Flags And Paving, For Hearth Or Wall Tiles: 665 records
+Glazed Ceramic Flags And Paving For Hearth Or Wall Tiles: 589 records
+-- Of A Water Absorption Coefficient By Weight Not Exceeding 0.5 %: 541 records
+Vases: 442 records
+Containing By Weight More Than 50 % Of Alumina (Ai,O,) Or Of A Mixture Or Compound Of Alumina And Of Silica (Si02): 437 records
+Roofing Tiles: 424 records
+
+HS Chapter: 70
+------------------------------
+Non-Wired Glass, Having An Absorbent, Reflecting Or Non-Reflecting Layer: 1,093 records
+Mirrors, Framed: 907 records
+Tableware Or Kitchenware: 803 records
+Glass Coloured Throughout The Mass (Body Tinted), Opacified,Flashed Or Merely Surface Ground: 638 records
+Glass Cubes And Other Glass Small Wares, Whether Or Not On A Backing, For Mosaics Or Similar Decorative Purposes: 592 records
+Safty Glass, Other: 585 records
+Safty Glass Of Size And Shape Suitable For Incorporation In Vehicles, Aircraft, Spacecraft Or Vessels: 580 records
+Mirrors,  Unframed: 531 records
+Multiple Walled Insulating Units Of Glass: 522 records
+Safty Glass Of Size And Shape Suitable For Incorporation In Vehicles,Aircraft, Spacecraft Or Vessels: 497 records
+
+HS Chapter: 71
+------------------------------
+Jewelry  Of Platinium And The Platinium Grop: 1,722 records
+Jewelry  Of Gold: 1,666 records
+Articles Of Personal Ornamentation: 1,592 records
+Imitation Jewellery Other: 1,401 records
+Cuff-Links: 975 records
+Jewelry  Of Base Metal Clad With Precious Metal: 929 records
+Jewelry  Of Silver, Whether Or Not Plated Or Clad With Other Precious Metal: 887 records
+Imitation Jewellery Of Plastic: 653 records
+Dust And Power Of Diamonds: 494 records
+Gold Ingots: 369 records
+
+HS Chapter: 72
+------------------------------
+Of A Height Of 80 Mm Or More, But Not Exceeding 220 Mm: 1,518 records
+Steel Of A Thickness Exceeding 10 Mm: 959 records
+Steel Of A Thickness Of 475 Mm Or More But Not Exceeding 10 Mm: 763 records
+Of A Height  Exceeding 220 Mm: 739 records
+Angles, Shapes And Sections: 588 records
+Painted, Varnished Or Coated With Plastics: 572 records
+Flat Rolled Products Of Iron Or Non Alloy Steel, Other: 538 records
+Stainless Steel Of A Thickness Exceeding 1 Mm But Less Than 3 Mm: 480 records
+Cold-Formed Or Cold-Finished From Flat-Rolled Products: 469 records
+Plated Or Coated With Zinc: 455 records
+
+HS Chapter: 73
+------------------------------
+Flanges: 2,498 records
+Other Screws And Bolts, Whether Or Not With Their Nuts Or Washers :: 2,266 records
+Threaded Elbows, Bends And Sleeves: 1,777 records
+Steel Structures, Other: 1,655 records
+Cold-Drawn Or Cold-Rolled (Cold-Reduced): 1,589 records
+Props And Similar Equipment For Scaffolding, Shuttering Or Pit Propping, Of Iron Or Steel: 1,573 records
+Tube Or Pipe Fittings, Other: 1,547 records
+Doors, Windows And Their Frames And Thresholds For Doors Of Iron Or Steel: 1,472 records
+Butt Welding Fittings: 1,446 records
+Iron Or Steel Fittings For Electric Wiring (Eg,Stays,Clips,Brackets),Suspension Or Connecting Devices For Insulator Chains: 1,423 records
+
+HS Chapter: 74
+------------------------------
+Copper Tubes And Pipes Of Copper Alloys: 960 records
+Copper Tubes And Pipes Of Refined Copper: 853 records
+Sanitary Ware And Parts Thereof Of Copper: 789 records
+Bars, Rods And Profiles Of Refined Copper: 479 records
+Copper Wire Of Which The Maximum Cross-Sectional Dimension Exceeds 6 Mm: 458 records
+Table, Kitchen Or Other Household Articles And Parts Thereof, Pot Scourers And Scouring Or Polishing Pads, Gloves And The Like, Of Copper: 311 records
+Copper Plate In Coils: 265 records
+- - - Other: 254 records
+Bars Of Copper-Zinc Base Alloys (Brass): 239 records
+Stranded Wire, Cables, Plaited Bands And The Like, Of Copper, Not Electrically Insulated: 227 records
+
+HS Chapter: 75
+------------------------------
+Articles For Domestic Purposes: 601 records
+Nickel Tubes, Pipes And Tube Or Pipe Fittings Of Nickel Alloys: 408 records
+Nickel Tube Or Pipe Fittings: 383 records
+Nickel Bars, Rods, Profiles And Wire Of Nickel Alloys: 256 records
+Nickel Articles, Other: 225 records
+Sanitary Wares: 141 records
+Reservoirs,Tanks,Vats And Similar Containers,Of Any Copacity,Not Fitted With Mechanical Or Thermal Equipment: 106 records
+Nails,Tacks,Nuts,Bolts,Screws: 98 records
+Window Frams For Structures: 85 records
+Nickel Tubes, Pipes and Tube or Pipe Fittings of Nickel Alloys: 78 records
+
+HS Chapter: 76
+------------------------------
+Aluminum Structures, Other: 1,118 records
+Plates And Trays Of Aluminum Flakes: 1,109 records
+- - - In Rolls Put Up For Retail Sale: 1,078 records
+Aluminum Bars, Rods And Profiles Hollow Profiles: 980 records
+Aluminum Fittings, Other: 875 records
+Aluminum Doors, Electrically Operated Doors For Garages: 792 records
+Aluminum Bars, Rods And Profiles Of Aluminium, Not Alloyed: 756 records
+Aluminum Plates Of Aluminium Alloys: 694 records
+Aluminum Plates Of Aluminium, Not Alloyed: 670 records
+Ties To Fasten Decoration Tile In Ceilings: 569 records
+
+HS Chapter: 78
+------------------------------
+Refined Lead: 96 records
+Other Articles Of Lead: 66 records
+Sheets, Strip And Foil Of A Thickness (Excluding Any Backing)Not Exceeding 02 Mm: 41 records
+Unwrought Lead, Not Refined, Other: 35 records
+Luminum Sheets, Strip, Other: 30 records
+Other Articles of Lead: 14 records
+Lead, Containing By Weight Antimony As The Principal Other Element: 11 records
+Unworked (Raw) Refined Lead in the Form of Alloy: 8 records
+Unworked (Raw) Refined Lead in the Form of Templates: 7 records
+Lead, Containing by Weight Antimony as the Principal Other Element: 7 records
+
+HS Chapter: 79
+------------------------------
+House Hold Ware: 606 records
+Containing By Weight 9999 % Or More Of Zinc: 292 records
+Cans,Boxes,And Similar Containers And Transport: 104 records
+Sanitary Ware: 94 records
+Zinc Dust: 78 records
+Containing By Weight Less Than 9999 % Of Zinc: 75 records
+Zinc Materials, Other: 71 records
+Containing by Weight 9999 Percent or More of Zinc: 56 records
+Reservoirs,Vats,Drums And Similar Containersnot Fitted With Mechanical Or Thermal Equipment: 49 records
+Cathodic Protection Anodes(Sacrificial Anodes) Used For Protecting Pipelines Ships Tanks,Etc,From Corrosion: 47 records
+
+HS Chapter: 80
+------------------------------
+Household Articles And Tableware(Jugs,Trys,Platsetc): 691 records
+Tin  Household Articles, Other: 87 records
+Household Articles and Tableware(Jugs, Trys, Platsetc): 75 records
+Tin Household Articles, Other: 37 records
+Hollow Bars: 14 records
+Vats,Reservoirs,Drums And Other Containers(Not Fitted With Mechanical Or Thermal Equipment: 12 records
+Unwrought Tin, Not Alloyed: 9 records
+(الأدوات المنزلية والمطبخية وأدوات المائدة (أباريق وصواني وصحون وغيرها: 6 records
+Unwrought Tin Alloys: 5 records
+Tin Bars, Rods, Profiles And Wires, Other: 1 records
+
+HS Chapter: 81
+------------------------------
+Titanium And Articles Thereof (N.E.S.): 237 records
+Unwrought Titanium; Waste And Scrap; Powden: 142 records
+Tantalum Containing At Least 998 % By Weight Of Magnesium: 132 records
+Titanium and Articles Thereof (N.E.S.): 61 records
+Manganese And Articles Thereof, Including Waste And Scrap: 44 records
+Titanium Waste And Scrap: 43 records
+Cermets And Articles Thereof, Including Waste And Scrap: 37 records
+Pipes And Tubes And Fillings Thereof And Hollow Bars: 35 records
+Articles Of Cobalt (N.E.S.): 22 records
+Unwrought;  Powders: 22 records
+
+HS Chapter: 82
+------------------------------
+Other Interchangeable Tools: 937 records
+Hand Tools, Other, Including Parts: 912 records
+Tools For Drilling, Other Than For Rock Drilling: 678 records
+Spanners Non-Adjustable: 613 records
+Hand Tools,Not For Husehold Use: 557 records
+Tools Of Two Or More Of The Headings 8202 To 8205, Put Up In Sets For Retail Sale: 543 records
+Hand Tools, Other: 486 records
+Rivet Guns: 425 records
+Safety Razors And Their Rase Metal Parts And Blads: 423 records
+Vices, Clamps And The Like: 397 records
+
+HS Chapter: 83
+------------------------------
+Other Mountings, Fittings And Similar Articles Suitable For Motor Vehicles, Of Base Metal: 1,849 records
+Base Metal Mountings And Fittings Suitable For Buildings: 1,757 records
+Base Metal Mountings, Fittings And Similar Articles Suitable For Furniture: 1,095 records
+Coated Electrodes Of Base Metal, For Electric Arc-Welding: 951 records
+Hinges Of Base Metal: 896 records
+Combination Operated Locks: 877 records
+Automatic Door Closers Of Base Metal: 803 records
+Frames Of Iron Or Steel: 802 records
+Doors Handles: 722 records
+Hat Racks, Hat Pegs, Brackets And Similar Fixtures Of Base Metal: 676 records
+
+HS Chapter: 84
+------------------------------
+Other: 3,124 records
+Central Air Conditioners: 3,094 records
+Parts For Taps, Cocks, Valves And Similar Appliances For Pipes, Boiler Shell, Tanks, Vats Or The Like: 2,904 records
+Parts Of Pumps, For Liquids: 2,698 records
+Parts For Air Conditioning Machines: 2,394 records
+Parts For Air Or Vacuum Pumps, Air Or Other Gas Compressors And Fans: 2,375 records
+Other Centrifugal Pumps, For Liquids: 2,337 records
+Valves Of Tubes For Wheels: 2,269 records
+Intake Air Filters For Internal Combustion Engines: 2,258 records
+Oil Or Petrol Filters For Internal Combustion Engines: 2,235 records
+
+HS Chapter: 85
+------------------------------
+#NAME?: 7,482 records
+Panels For A Voltage Not Exceeding 1,000 V: 3,619 records
+Boards, Panels, Consoles Desks, Cabinets And Other Bases For The Goods Of Heading No 8537, Not Equipped With Their Appuratus: 2,790 records
+Machines For The Reception, Conversion And Transmission Or Regeneration Of Voice, Images Or Other Data, Including Switching And Routing Apparatus: 2,461 records
+- - - Electric Cable Of A Cross-Section Exceeding 10 Mm And A Voltage Exceeding 300 V: 2,284 records
+Automatic Circuit Breakers For 1000 Volts Or Less: 2,108 records
+Other: 2,050 records
+Parts For Electrical Transformers, Static Converters (E.G. Rectifiers) And Inductors: 1,968 records
+Other Lighting Or Visual Signaling Equipment, Of A Kind Used For Motorcycles Or Motor Vehicles (N.E.S.): 1,936 records
+For A Voltage Not Exceeding 80 V: 1,901 records
+
+HS Chapter: 86
+------------------------------
+Railway Or Tramway Track Fixtures And Fittings, Mechanical (Including Electro Mechanical) Signaling, Safety Or Traffic Control Equipment For Railways, Tramways, Roads, Inland Waterways, Parking Facilities, Port Installation, Air Field Parts Of The Foregoing: 635 records
+Containers (Including Containers For The Transport Of Fluids) Specially Designed And Equipped For Carriage By One Or More Modes Of Transport: 626 records
+Containers (Including Containers for the Transport of Fluids) Specially Designed and Equipped for Carriage by One or More Modes of Transport: 85 records
+Parts For Railway Or Tramway Locomotives: 77 records
+Self Propelled Railway, Or Tramway Coaches, Powered From An External Source Of Electricity: 68 records
+Railway Or Tramway Passenger Coaches, Not Self Propelled, Luggage Vans, Post Office Coaches And Other Special Purpose Railway Or Tramway Coaches, Not Self Propelled: 40 records
+Railway Or Tramway Maintenance Or Service Vehicles, Whether Or Not Self Propelled (E.G. Workshops, Cranes, Ballast Tampers, Track Liners, Testing Coaches And Track Inspection Vehicles): 39 records
+Other Including Parts For Bogies And Bissell Bogies: 31 records
+Parts Of Railway Or Tramway Locomotives: 29 records
+Parts: 29 records
+
+HS Chapter: 87
+------------------------------
+Motor Vehicle The Year Clearing Or Subsequent Of The Year: 6,151 records
+Motor Vehicle The First Year Of Befor Clearing: 3,384 records
+Luggage Carriers Or Nets: 1,869 records
+Bumpers And Parts Thereof: 1,803 records
+- Brakes And Servo-Brakes; And Parts Thereof: 1,785 records
+Parts And Accessories, Other Other: 1,782 records
+Suspension Shock-Absorbers: 1,667 records
+Clutches And Parts Thereof: 1,386 records
+Parts And Accessories, Other: 1,309 records
+Parts For Work Trucks, Self Propelled, Not Fitted With Lifting Or Handling Of Heading 870911 To 870919: 1,273 records
+
+HS Chapter: 88
+------------------------------
+Other Parts Of Aeroplanes Or Helicopters:: 2,546 records
+- Other parts of aeroplanes, helicopters or unmanned aircraft: 693 records
+Other Parts of Aircraft or Helicopters: 286 records
+Under-Carriages And Parts Thereof :: 258 records
+Bodies, Structures, Body Segments and External or Internal Parts Thereof: 198 records
+Propellers And Rotors And Parts Thereof :: 97 records
+Other Ground Flying Trainers And Parts Thereof: 95 records
+- Under-carriages and parts thereof: 95 records
+Parts,Other :: 74 records
+- Other: 68 records
+
+HS Chapter: 89
+------------------------------
+Inflatable Rafts: 345 records
+- - - Motor Boots From Fibar Glass Other Than Outboard: 269 records
+Floating Structures, Other: 240 records
+Boats Without Motors: 205 records
+Motorboats, Other Than Outboard Motorboats: 157 records
+Jet Ski: 122 records
+Boats, Other: 117 records
+Inflatable Yachts And Other Vessels For Pleasure Or Sports, Rowing Boats And Canoes: 109 records
+Vessels,Boats,Warships Of All Kind And Lifeboats: 88 records
+Sailboats, With Or Without Auxiliary Motor: 62 records
+
+HS Chapter: 90
+------------------------------
+Parts And Accessories: 3,458 records
+Surgery Sets Contain: Gauze, Cotton Wool, Forceps' Scissor: 2,578 records
+Instruments And Apparatus For Measuring Or Checking Pressure: 1,672 records
+Instruments And Apparatus For Measuring Or Checking Flow Or Level Of Liquids: 1,462 records
+Parts And Accessories Of Articles Of Heading 90.27, Other Than Gas Or Smoke Analysis Apparatus: 1,410 records
+Parts And Accessories For The Articles Of Heading 90/26: 1,340 records
+Other Instruments And Appliances: 1,331 records
+Gas Or Smoke Analysis Apparatus: 1,302 records
+Automatic Regulating Apparatus, Other: 1,298 records
+Sunglasses: 1,199 records
+
+HS Chapter: 91
+------------------------------
+Watches With Mechanical Display Only: 1,848 records
+Watches With Automatic Winding: 1,230 records
+Watches With Opto-Clectronic Display Only: 347 records
+Watches, Other: 299 records
+Watch Straps Of Artifical Plastic Materials: 236 records
+Panel Clocks For Aircraft, Electrically Operated: 229 records
+Watches Other: 222 records
+Watches, Electrically Operated: 214 records
+Mechanical Wristwatches, Made of Precious Metal or of Base Metal Clad with Precious Metal: 175 records
+Time Switches With Clock Or Watch Movement Or With Synchronous Motor: 167 records
+
+HS Chapter: 92
+------------------------------
+Keyboard Instruments, Other Than Accordions: 164 records
+Musical Instruments, Other: 106 records
+Grand Pianos: 81 records
+Lutes: 66 records
+Parts And Accessories For The Musical Instruments Of Heading No 9202: 64 records
+Musical Boxes: 49 records
+Pianos, Other: 46 records
+Parts And Accessories For The Musical Instruments Of Heading No 9207: 41 records
+Upright Pianos: 31 records
+Drums: 30 records
+
+HS Chapter: 93
+------------------------------
+Non Specified Items: 1,235 records
+Cartridges,Parts And Accessories,For Hunting Or Sports Shooting: 74 records
+Cartridges  For Hunting Or Sports Shooting: 59 records
+Other Sporting, Hunting Or Target-Shooting Rifles: 36 records
+Other Sporting Huntinp Or Target-Shooting Shotguns, Including Combination Shotgun-Nfles: 34 records
+Cartridges, Other: 34 records
+Fishguns (Underwater): 30 records
+Arms, Other: 26 records
+Parts And Accessories Of Cartridges For Hunting Or Sports Shooting: 19 records
+Other Cartridges And Parts Thereof: 19 records
+
+HS Chapter: 94
+------------------------------
+Office Desks: 3,103 records
+Wardrobes: 2,688 records
+Seats. Upholstered: 2,661 records
+Chandeliers And Other Electric Ceiling Or Wall Lightings Fittings, Excluding Those Of A Kind Used For Lighting Public Open Spaces Or Thorough Fares: 2,254 records
+Parts Of Furniture: 1,865 records
+Lamps For Exterior Lighting ( Street Lamps , Porch And Gate Lamps , Public Gardens Lamps Etc ): 1,702 records
+Laboratories Furniture, Other: 1,681 records
+-- Other: 1,641 records
+Childrens  Seats Designed To Be Hung On The Back Of Other Seats: 1,609 records
+Furniture Of Plastics: 1,466 records
+
+HS Chapter: 95
+------------------------------
+Articles And Equipme For General Physical Exercise Gymnastics Or Athletics: 1,807 records
+Dolls: 1,079 records
+Other Toys: 676 records
+Inflatable: 468 records
+Video Game Consoles And Machines, Other Than Those Of Subheading 9504.30: 433 records
+Gymnasium Articles, Other: 423 records
+- - - Other: 373 records
+Roundabouts, Swings: 346 records
+Bicycles: 343 records
+Articles For Christmas Festivities: 338 records
+
+HS Chapter: 96
+------------------------------
+Feminine Pads: 1,182 records
+Tooth Brushes.: 1,044 records
+Ball Point Pens.: 1,028 records
+Napkins For Babies: 981 records
+Travel Sets For Personal Toilet, Sewing Or Shoe Or Clothes Cleaning.: 520 records
+Brushes Of Rubber Or Plastics, Moulded In One Piece, And Brushes For House-Keeping Clothes Or Shoes: 485 records
+Felt Tipped And Other Porous Tipped Pens And Markers.: 474 records
+Brushes, Other: 466 records
+Artists Brushes.: 461 records
+Other Brushes.: 391 records
+
+HS Chapter: 97
+------------------------------
+Paintings, Drawings And Pastels: 752 records
+Original Sculptures & Statuary, In Any Material.: 384 records
+- Other: 162 records
+-- Paintings, Drawings and Pastels: 148 records
+-- Paintings, drawings and pastels: 118 records
+Antique Furniture And Parts: 115 records
+Antique Works Of Painting And Cal0Ligraphy: 107 records
+Original Engravings, Prints & Lithographs.: 60 records
+-- Other: 58 records
+Collections And Collectors' Pieces Of Zoological, Botanical, Mineralogical, Anatomical, Historical, Archaeological, Palaeontological, Ethnographic Or Numismatic Interest, Of Ethnographic Interest (Fossils): 57 records
+
+HS Chapter: 98
+------------------------------
+Personel Effects: 848 records
+Personal Luggage: 163 records
+Used Household Appliances: 23 records
+Persoal Luggage and Gifts Accompanied by Travelers, with Value Exceeds (3000) Three Thousand Riyals, Is Not Exempt from Customs Duties Under the Unified Customs Tariff.: 5 records
+Other Impors for Embassies and Consulates: 4 records
+Foodstuffs and Beverages for Embassies and Consulates: 2 records
+
