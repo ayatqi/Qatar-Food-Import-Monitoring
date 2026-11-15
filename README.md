@@ -176,9 +176,9 @@ _To be added._
 
 | Model | Validation MAE (t) | Validation RMSE (t) | Validation sMAPE (%) | Validation MASE | Rolling sMAPE (%) | Rolling MASE | Years better than 12-month avg (sMAPE) | Months better than 12-month avg | Member |
 |---|---|---|---|---|---|---|---|---|---|
-| Seasonal naive | 3,083 | 8,703 | 27.4 | 1.12 | 26.7 | 1.02 | - | - | Maryam |
-| Naive | 2,838 | 8,148 | 22.0 | 0.88 | 22.9 | 0.86 | - | - | Maryam |
-| 12-month average | 2,512 | 6,547 | 20.8 | 0.84 | 21.0 | 0.81 | - | - | Maryam |
+| Seasonal naive | 3,083 | 8,703 | 27.4 | 1.12 | 26.7 | 1.02 | - | - | Maryam & Ayat |
+| Naive | 2,838 | 8,148 | 22.0 | 0.88 | 22.9 | 0.86 | - | - | Maryam & Ayat |
+| 12-month average | 2,512 | 6,547 | 20.8 | 0.84 | 21.0 | 0.81 | - | - | Maryam & Ayat|
 | Linear Regression | 2,429 | 6,731 | 19.5 | 0.79 | **19.9** | 0.76 | 5 of 6 | 46 of 72 | Maryam |
 | Decision Tree | 2,336 | **6,170** | 19.2 | 0.78 | 20.7 | 0.80 | 3 of 6 | 39 of 72 | Ayat |
 | **Random Forest** | **2,263** | 6,330 | **18.6** | **0.74** | **19.9** | **0.76** | 5 of 6 | **50 of 72** | Ayat |
