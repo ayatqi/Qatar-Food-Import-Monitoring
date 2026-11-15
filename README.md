@@ -148,10 +148,6 @@ dataset/
     features.csv                 shared feature table: target, features, split (Section 5)
     val_predictions_dt_rf.csv    validation predictions of the Decision Tree and Random Forest (Section 6.2)
 figures/                         notebook figures (EDA: 1-7, features: 8, models: 9-12)
-report/
-  Qatar_Food_Import_Monitoring_Report.docx   IEEE report (draft)
-  make_report_figures.py                     builds the column-width figures for the report
-  figures/                                   report figures
 qataImports-draft.ipynb          main notebook
 requirements.txt
 ```
