@@ -47,7 +47,9 @@ dataset/
     group_month.csv              one row per food group and month (17 groups x 146 months)
     group_country_month.csv      one row per food group, country and month
     watch_list_eda.csv           first monitoring ranking (Section 4.10)
-figures/                         EDA figures (Figures 1-7) for the report and slides
+    features.csv                 shared feature table: target, features, split (Section 5)
+    val_predictions_dt_rf.csv    validation predictions of the Decision Tree and Random Forest (Section 6.2)
+figures/                         figures for the report and slides (EDA: 1-7, features: 8, models: 9-12)
 qataImports-draft.ipynb          main notebook
 requirements.txt
 ```
