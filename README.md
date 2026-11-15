@@ -30,7 +30,7 @@ Each row is one product, origin country and month, with 9 variables: year, quart
 | Product codes lost their leading zero (42,908 in 2014-2018, 19,673 in 2025-2026) | Padded the codes with zeros, after checking they match real codes | Otherwise chapters 01-09 (meat, fish, dairy, vegetables, fruit) are lost |
 | One monthly summary row for small items, with no product or country (146 rows) | Removed | Cannot be assigned to a food group or country; under 0.7% of weight |
 | Reporting threshold fell from 50,000 to 20,000 QR in 2024 | Applied the 50,000 QR rule to all years (21,012 rows removed) | Otherwise 2024+ has 29% more food rows (1.6% more weight) for a reporting reason only |
-| 5 country names spelled in two ways | Merged with a mapping table (189 to 184 names) | One country = one name |
+| Country names spelled in different ways (e.g. Ukraine / Ukrania, Burma / Myanmar, Hongkong / Hong Kong) and labels that are not a country | 18 fixes in a mapping table (189 to 176 names); non-country labels set to "Unknown" | One country = one name |
 | Codes have 8 digits until 2024 and 12 digits from 2025 | Grouped by HS chapter (first 2 digits) | The chapter is the same in both; at least 99.3% of each group's 2025 weight is in codes already used in 2023-2024 |
 | Which products are food? | Kept 18 HS chapters of food for people; left out 05 (inedible), 12 (fodder) and 23 (animal feed); in chapter 01 kept only meat animals | Focus on food for people |
 | Zero weight | Removed 1 food row | Weight is the target |
@@ -42,7 +42,7 @@ No missing values and no duplicate rows were found.
 
 - Aggregated the 237,702 clean food rows to **one row per food group and month**.
 - Dropped **Plant extracts and gums**: it has an empty month (July 2017) and under 0.1% of food weight. This leaves **17 food groups x 146 months = 2,482 rows**, with no gaps.
-- Built a second table with **one row per food group, country and month** (71,535 rows) for the concentration measures.
+- Built a second table with **one row per food group, country and month** (71,494 rows, 146 supplier countries) for the concentration measures.
 - January-February 2026 is a partial year. It is kept only as a final check.
 
 ## What we found in the data (notebook Section 4)
