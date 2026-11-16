@@ -1,0 +1,36 @@
+{
+  "features": [
+    "log_lag1",
+    "log_mean6",
+    "log_mean12",
+    "log_lag12",
+    "month_sin",
+    "month_cos",
+    "blockade",
+    "covid",
+    "fifa"
+  ],
+  "linear_regression": {
+    "setting": "Ridge alpha=100",
+    "window": "5 years",
+    "window_months": 60
+  },
+  "random_forest": {
+    "params": {
+      "max_depth": 6,
+      "min_samples_leaf": 5,
+      "max_features": 0.5
+    },
+    "window": "3 years",
+    "window_months": 36,
+    "n_estimators": 200
+  },
+  "chosen_model": "Random Forest (3 years)",
+  "validation_mape": {
+    "Seasonal baseline (same month last year)": 30.28,
+    "Last month": 26.53,
+    "Mean of last 6 months": 24.34,
+    "Linear Regression (Ridge alpha=100, 5 years)": 21.89,
+    "Random Forest (3 years)": 21.69
+  }
+}
