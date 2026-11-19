@@ -1,8 +1,0 @@
-# Large intermediate files: rebuilt by running the notebook (over GitHub's 100 MB limit)
-dataset/combined/qatar_imports_combined.csv
-dataset/combined/qatar_imports_cleaned.csv
-
-# Jupyter / Python
-.ipynb_checkpoints/
-__pycache__/
-*.pyc
