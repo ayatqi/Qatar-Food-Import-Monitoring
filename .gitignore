@@ -6,3 +6,9 @@ dataset/combined/qatar_imports_cleaned.csv
 .ipynb_checkpoints/
 __pycache__/
 *.pyc
+report/figures/fig1_blockade_suppliers.png
+report/figures/fig2_watch_list.png
+/report
+dataset/combined/food_products.csv
+dataset/prepared/val_predictions_dt_rf.csv
+dataset/combined/food_products.csv

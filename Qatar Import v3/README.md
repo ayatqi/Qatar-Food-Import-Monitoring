@@ -16,7 +16,7 @@ Ayat Al Khulaqi (60324670) · Maryam Alkhaldi (60322320) · Haleema Sadia (60328
 | Decision Tree (depth 5, 3-year window) | 23.1% |
 | Gradient Boosting (scikit-learn, 3-year window) | 20.3% |
 | **Random Forest (5-year window), the chosen model** | **18.4%** |
-| XGBoost (3-year window, untuned; needs `xgboost`) | 20.4% |
+| XGBoost (tuned: learning rate 0.03, depth 3, lambda 1; 3-year window; needs `xgboost`) | 20.2% |
 
 - **RQ2:** Yes. Random Forest has about a 33% smaller error than the seasonal baseline (better in all 12 test months), and is about 4 points better than the best simple rule.
 - **RQ1, watch first:** Live meat animals, Sugar and confectionery, Cereals, Fats and oils, Prepared meat and fish. Meat is the most concentrated group (57% from Brazil) but steady.
@@ -67,4 +67,4 @@ cd notebooks
 Random seeds are fixed (`SEED = 42` in `src/helpers.py`).
 
 ## Status
-- XGBoost (Notebook 04, 6.4b; Notebook 05 test) runs only where `pip install xgboost` works; without it, the notebooks skip it and use scikit-learn's gradient boosting for the boosting step.
+- XGBoost (Notebook 04, 6.4b; Notebook 05 test) runs only where `pip install xgboost` works; without it, the notebooks skip it and use scikit-learn's gradient boosting for the boosting step. XGBoost is tuned in 6.6 (18 settings) and runs on one thread, so its results are the same on every computer.

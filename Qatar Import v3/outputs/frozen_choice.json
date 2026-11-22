@@ -33,6 +33,11 @@
     "window_months": 36
   },
   "xgboost": {
+    "params": {
+      "learning_rate": 0.03,
+      "max_depth": 3,
+      "reg_lambda": 1
+    },
     "window": "3 years",
     "window_months": 36
   },
@@ -55,6 +60,6 @@
     "Decision Tree (3 years)": 23.92,
     "Random Forest (5 years)": 21.62,
     "Gradient Boosting (3 years)": 22.34,
-    "XGBoost (3 years)": 22.09
+    "XGBoost (3 years)": 21.87
   }
 }
