@@ -2,6 +2,7 @@
 # Small shared functions used by more than one notebook.
 # Kept short on purpose: metrics, the walk-forward loop, and the chart style.
 
+import os
 import warnings
 import numpy as np
 import pandas as pd
@@ -10,6 +11,9 @@ import matplotlib.pyplot as plt
 # Some scikit-learn / joblib version combinations print a harmless warning every time a
 # Random Forest is trained. It does not change any result, so we hide it to keep the output readable.
 warnings.filterwarnings("ignore", message=".*sklearn.utils.parallel.delayed.*")
+# Random Forest trains its trees in separate worker processes, which do not see the filter above,
+# so the same harmless warning is also switched off for them (they read this setting when they start).
+os.environ.setdefault("PYTHONWARNINGS", "ignore::UserWarning")
 
 SEED = 42  # fixed seed so every run gives the same numbers
 
@@ -36,7 +40,7 @@ def set_style():
         "font.size": 10,
     })
 
-# Main periods found in the EDA (Notebook 02, 4.3). Used for shading charts,
+# Main periods found in exploration (Notebook 02, 4.3). Used for shading charts,
 # and the blockade dates also for the "blockade in force last month" feature.
 REGIMES = {
     "Blockade": ("2017-06-01", "2020-12-01"),

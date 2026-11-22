@@ -21,22 +21,22 @@ Ayat Al Khulaqi (60324670) · Maryam Alkhaldi (60322320) · Haleema Sadia (60328
 | XGBoost (tuned: learning rate 0.03, depth 3, lambda 1; 3-year window; needs `xgboost`) | 20.2% |
 
 - **RQ2:** Yes. Random Forest has about a 33% smaller error than the seasonal baseline and beats both the seasonal baseline and the 6-month mean in all 12 test months. It is about 4 points better than the simple rules (last month, 6- and 12-month means).
-- **Why the gain over the simple rules is modest:** a forecast that already knows the following month is no better than the model; three jumpy groups (Cereals, Live meat animals, Sugar) carry 42% of the error, and much of it is product mix (Notebook 04, 7.3c and 7.3d).
+- **Why the gain over the simple rules is modest:** a forecast that already knows the following month is no better than the model; three jumpy groups (Cereals, Live meat animals, Sugar) carry 42% of the error, and part of it looks like product mix (Notebook 04, 7.3c and 7.3d).
 - **RQ1, watch first:** Live meat animals, Sugar and confectionery, Cereals, Fats and oils, Prepared meat and fish. Meat is the most concentrated group (57% from Brazil) but steady.
 - **Features use only information known at forecast time** (lags, averages, month, Ramadan, World Cup, blockade last month).
 
 ## Team contributions
 | Member | Contribution |
 |---|---|
-| **Ayat Al Khulaqi** | Data loading, cleaning, food-group mapping and EDA; **Decision Tree and Random Forest** (Notebook 04, 6.3a and 6.3b) |
-| **Maryam Alkhaldi** | **Seasonal baseline, simple rules and Linear Regression** (Notebook 04, 6.1 and 6.2); training-window experiment; cleaning (unit errors); notebook structure |
+| **Ayat Al Khulaqi** | **Decision Tree and Random Forest** (Notebook 04, 6.3a and 6.3b) |
+| **Maryam Alkhaldi** | **Seasonal baseline, simple rules and Linear Regression** (Notebook 04, 6.1 and 6.2) |
 | **Haleema Sadia** | **Gradient Boosting and XGBoost** (Notebook 04, 6.4a and 6.4b) |
-| Shared | Framing, EDA conclusion, evaluation, watch list, deployment and monitoring |
+| Shared | **Loading, cleaning, food-group choice and EDA:** Ayat built the first version; Maryam extended and refined it and combined both versions into the final notebooks. Also framing, features, the training-window experiment, evaluation, watch list, deployment and monitoring |
 
-## How the project is organised (course lifecycle, Lecture 02)
+## How the project is organised (course lifecycle, Lectures 02 and 11)
 | Notebook | Stages | Main output |
 |---|---|---|
-| `01_frame_acquire_prepare.ipynb` | 1 Frame · 2 Acquire, clean & understand · 3 Prepare | `data/processed/clean_rows_ch01_24.csv.gz` |
+| `01_frame_acquire_prepare.ipynb` | 1 Frame · 2 Acquire & understand · 3 Prepare | `data/processed/clean_rows_ch01_24.csv.gz` |
 | `02_explore.ipynb` | 4 Explore (food-group choice, regimes, variability, seasonality, concentration, EDA conclusion) | `monthly_groups.csv`, `food_groups.csv`, `outputs/eda_summary.csv` |
 | `03_features.ipynb` | 5 Engineer features | `data/processed/features.csv` |
 | `04_model_validate.ipynb` | 6 Model (baselines and LR: Maryam; DT and RF: Ayat; Gradient Boosting and XGBoost: Haleema) · 7 Evaluate on validation | `outputs/experiment_log.csv`, `validation_results.csv`, `frozen_choice.json` |
@@ -57,8 +57,8 @@ Put the three CSV files in `data/raw/`. The data is published as open data under
 - **Target:** log of next month's weight. **Horizon:** 1 month.
 - **Features:** last month, mean of the last 6 and 12 months, same month last year, month of year, Ramadan (this month and next), World Cup year, and blockade in force last month. All are known at forecast time.
 - **Validation:** sliding (walk-forward). Train on the W months before month *t*, predict *t*, slide. Same 60 months (2020 to 2024) for every window and model.
-- **Training window:** chosen by lowest validation MAPE among 6 months, 1, 3, 5 years and all data: 5 years (RF, LR), 3 years (DT, GB, XGBoost). In-between windows (2, 4, 6, 7 years) were tested later as a validation-only check: 4 years is slightly lower (0.1 points for RF and LR), so the frozen choice was kept.
-- **Test:** 2025, walk-forward with the frozen choice, used once for the choice. **Monitoring:** Jan to Feb 2026.
+- **Training window:** chosen by lowest validation MAPE among the planned windows (6 months, 1, 3, 5 years and all data): 5 years (RF, LR), 3 years (DT, GB, XGBoost). A finer check with 2, 4, 6 and 7 years shows the same shape; 4 years is lower by only 0.1 points for RF and LR, so the planned choice was kept.
+- **Test:** 2025, walk-forward with the frozen choice, used once. **Monitoring:** Jan to Feb 2026.
 - **Cleaning:** suspected unit errors are found by comparing each row with the typical price from **earlier months only**.
 - **Value check:** value (QR) is also forecast as a second view (Notebook 04, 7.3d; Notebook 05); the main target stays weight.
 
