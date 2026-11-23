@@ -47,12 +47,38 @@ Main cleaning steps (Notebook 01):
 - **Concentration:** Sugar depends most on one country (72% from India in 2022-2024), then Meat (52% from Brazil). India's share of sugar fell from 87% to 38% after its export limits.
 
 ## Stage 5: Engineer features
-One row per food group per month (Jan 2015 to Feb 2026). Target: the log of the month's weight. **10 features, all known at the end of the month before:**
-- last month, the mean of the last 6 and 12 months, the same month last year
-- month of the year (as sine and cosine), Ramadan share this month and next month
-- World Cup year (2022), blockade in force last month
+Notebook 03 turns the monthly table into a **modelling table**: one row per food group per month, 17 groups × 134 months (Jan 2015 to Feb 2026) = 2,278 rows. 2014 is used only to build the first features, because the 12-month mean and "same month last year" need a year of history.
 
-Every lag and rolling mean uses `shift(1)` first, and an automatic check confirms that no feature uses the month it forecasts.
+**How a row is built.** The row for month *t* holds that month's weight (the target) and features that use data **only up to month *t*−1**. Example: the row for March 2023 has March's weight as the target, `lag1` = February's weight and `mean6` = the mean of September 2022 to February 2023. "Forecasting next month" means: at the end of February, forecast March.
+
+**Target: the log of the weight.** Weights are very skewed and the groups differ about 50 times in size. On a log scale a 10% change looks the same for Cereals as for Cocoa, so **one pooled model can learn from all 17 groups together**. The model predicts log(weight), and the forecast is turned back into tonnes before any error is measured.
+
+**The 10 features.** Each one comes from a finding in Stage 4 (Explore):
+
+| Feature | Meaning | Why (finding in Stage 4) |
+|---|---|---|
+| `log_lag1` | weight last month | the best simple rule for the 7 smoother groups |
+| `log_mean6` | mean of the last 6 months | averages smooth out single large records |
+| `log_mean12` | mean of the last 12 months | the best simple rule overall (24.5% MAPE in the EDA) |
+| `log_lag12` | same month last year | the seasonal signal: weak alone, but useful together with the averages |
+| `month_sin`, `month_cos` | month of the year as a point on a circle | seasonality is moderate; on a circle December sits next to January |
+| `ramadan_share`, `ramadan_next` | share of this month and of next month that falls in Ramadan | imports rise before Ramadan for 12 of 17 groups; Ramadan moves about 11 days each year, so the month number cannot capture it |
+| `fifa` | 1 in 2022, the World Cup year | imports were higher all of 2022 (build-up in Sep-Nov, dip in Jan-Mar 2023) |
+| `blockade_last_month` | 1 if the blockade was in force last month | the level changed during the blockade; June 2017 (the surprise) is 0, July 2017 is 1 |
+
+**Why four "memory" features and not many single lags?** The 6-month mean already contains months 2 and 3, smoothed; averages forecast better than single months because single months are lumpy; and fewer, smoother features suit short training windows. Lags 2 and 3 are still built, so Stage 6 can check that nothing is lost.
+
+**The leakage rule: every feature must be known at the end of the month before.**
+- Every lag and rolling mean is computed inside each group, with `shift(1)` **before** the rolling window, so a mean never includes the month it forecasts.
+- The calendar, Ramadan and the World Cup dates were known years in advance, so `ramadan_next` may look one month ahead.
+- Sudden events (the start of the blockade, COVID, export bans) are **not** features: nobody knew their dates in advance. Only the fair form "was it in force last month" is used.
+- Checks: by hand for one group, then automatically for all groups (`lag1` equals the row above; `mean6` equals the mean of the 6 rows above). Before saving, the table is checked for duplicates, a positive target, no missing or infinite features, and the same number of months in every group.
+
+**What the features can and cannot tell the model** (correlations on 2015-2024 only):
+- The four level features correlate 0.94 to 0.96 with the target, because big groups stay big; they also correlate 0.93 to 0.995 with each other, so Linear Regression weights should not be read one by one.
+- With the **surprise** (this month above or below its 12-month mean), every feature correlates below 0.15. Most of next month's surprise is not predictable from the past, so we expected models to beat the weak seasonal baseline but gain only modestly over the strong simple rules.
+
+**Kept only for comparison in Stage 6 (not used by the final models):** lags 2 and 3; group dummies; past price per tonne and past value (this month's value would give away the answer, since value = weight × price); hindsight flags for the blockade and COVID periods; and the World Cup as build-up + dip instead of the whole year. In the feature check (Notebook 04, 6.7) none of these gained more than 0.35 points, so the 10 features were kept.
 
 ## Stage 6: Model
 - **Models:** seasonal baseline and simple rules, Linear Regression (Ridge), Decision Tree, Random Forest, Gradient Boosting and XGBoost. One pooled model for all 17 groups.
