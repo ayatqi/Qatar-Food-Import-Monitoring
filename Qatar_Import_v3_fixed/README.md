@@ -3,27 +3,97 @@
 **DSAI 5101: Principles of Data Science & Machine Learning · UDST · Fall 2026 · Group 3**
 Ayat Al Khulaqi (60324670) · Maryam Alkhaldi (60322320) · Haleema Sadia (60328150)
 
-## Research questions
+Which food groups should Qatar watch first, and can machine learning forecast next month's imports?
+
+## Roadmap: nine lifecycle stages in five notebooks
+The project follows the course lifecycle (Lectures 02 and 11). This README and the slides follow the same order.
+
+| Stages | Notebook | Main output |
+|---|---|---|
+| 1 Frame · 2 Acquire & understand · 3 Prepare | `01_frame_acquire_prepare.ipynb` | `data/processed/clean_rows_ch01_24.csv.gz` |
+| 4 Explore | `02_explore.ipynb` | `data/processed/monthly_groups.csv`, `food_groups.csv`, `outputs/eda_summary.csv` |
+| 5 Engineer features | `03_features.ipynb` | `data/processed/features.csv` |
+| 6 Model · 7 Evaluate on validation | `04_model_validate.ipynb` | `outputs/experiment_log.csv`, `validation_results.csv`, `frozen_choice.json` |
+| 7 Final test · 8 Deploy · 9 Monitor | `05_test_deploy_monitor.ipynb` | `outputs/test_results_2025.csv`, `watch_list.csv`, `forecast_2026_03.csv` |
+
+## Stage 1: Frame
+Qatar imports most of its food. If a food group comes mainly from one or two countries, a problem there can quickly reduce what reaches the market, as the 2017 blockade showed.
+
 - **RQ1:** Which food groups need closer monitoring because they depend on few source countries, change a lot from month to month, or are hard to forecast?
 - **RQ2:** Can machine learning forecast **next month's** imported weight (tonnes) per food group better than a simple seasonal baseline (same month last year)?
+- **Success measure:** MAPE (mean absolute percentage error), so every food group counts equally. Success = beat the seasonal baseline; the honest bar = also beat the best simple rule (the 6-month mean).
+- The results describe import patterns. They are not proof of shortages.
 
-## Main results
-| | 2025 test MAPE |
-|---|---|
-| Seasonal baseline (same month last year) | 27.3% |
-| Mean of last 6 months | 22.7% |
-| Last month | 22.1% |
-| Mean of last 12 months | 22.0% |
-| Linear Regression (Ridge α=100, 5-year window) | 19.6% |
-| Decision Tree (depth 5, 3-year window) | 23.1% |
-| Gradient Boosting (scikit-learn, 3-year window) | 20.3% |
-| **Random Forest (5-year window), the chosen model** | **18.2%** |
-| XGBoost (tuned: learning rate 0.03, depth 3, lambda 1; 3-year window; needs `xgboost`) | 20.2% |
+## Stages 2 and 3: Acquire and Prepare
+Three files from the Qatar Open Data portal (Planning and Statistics Authority): monthly import records by HS product code and country of origin, with weight (kg) and value (QR).
 
-- **RQ2:** Yes. Random Forest has about a 33% smaller error than the seasonal baseline and beats both the seasonal baseline and the 6-month mean in all 12 test months. It is about 4 points better than the simple rules (last month, 6- and 12-month means).
-- **Why the gain over the simple rules is modest:** a forecast that already knows the following month is no better than the model; three jumpy groups (Cereals, Live meat animals, Sugar) carry 42% of the error, and part of it looks like product mix (Notebook 04, 7.3c and 7.3d).
-- **RQ1, watch first:** Live meat animals, Sugar and confectionery, Cereals, Fats and oils, Prepared meat and fish. Meat is the most concentrated group (57% from Brazil) but steady.
-- **Features use only information known at forecast time** (lags, averages, month, Ramadan, World Cup, blockade last month).
+| File in `data/raw/` | Period | Rows | Source |
+|---|---|---|---|
+| `qatar-imports-2014-2018.csv` | 2014-2018 | 644,486 | [Qatar Imports 2014-2018](https://www.data.gov.qa/explore/dataset/qatar-imports-2014-2018/) |
+| `qatar-imports-2019-2024.csv` | 2019-2024 | 830,494 | [Qatar Imports 2019-2024](https://www.data.gov.qa/explore/dataset/qatar-imports-2019-2024-copy/) |
+| `qatar-imports-2025-2026.csv` | Jan 2025 - Feb 2026 | 252,048 | [Qatar Imports 2025-2026](https://www.data.gov.qa/explore/dataset/qatar-imports-2025-2026/) |
+
+Main cleaning steps (Notebook 01):
+- Gave the three files the same column names and padded product codes that lost their leading zero (otherwise chapters 01-09 are lost).
+- Removed the monthly "catch-all" rows and kept food chapters 01-24.
+- Applied the same 50,000 QR reporting threshold to every year (the portal lowered it in 2024).
+- Fixed suspected unit errors: a row priced below 1/50 of the product's typical price per kg, where the typical price comes from **earlier months only**. 208 rows were flagged: 207 weights were imputed and 1 row was removed.
+
+## Stage 4: Explore
+- **17 food groups** (HS chapters that are food for people and complete in every month; live animals limited to meat animals).
+- **The blockade changed where food comes from:** the blockading countries' share fell from 32% to almost 0% in 2017.
+- **Imports are lumpy:** groups with fewer records swing more (correlation −0.88); 31 of 33 unusual months come from the timing of large Cereals records.
+- **Seasonality is weak** and often changed after 2017, so "same month last year" is a weak baseline; the 6- and 12-month means are stronger.
+- **Concentration:** Sugar depends most on one country (72% from India in 2022-2024), then Meat (52% from Brazil). India's share of sugar fell from 87% to 38% after its export limits.
+
+## Stage 5: Engineer features
+One row per food group per month (Jan 2015 to Feb 2026). Target: the log of the month's weight. **10 features, all known at the end of the month before:**
+- last month, the mean of the last 6 and 12 months, the same month last year
+- month of the year (as sine and cosine), Ramadan share this month and next month
+- World Cup year (2022), blockade in force last month
+
+Every lag and rolling mean uses `shift(1)` first, and an automatic check confirms that no feature uses the month it forecasts.
+
+## Stage 6: Model
+- **Models:** seasonal baseline and simple rules, Linear Regression (Ridge), Decision Tree, Random Forest, Gradient Boosting and XGBoost. One pooled model for all 17 groups.
+- **Validation:** walk-forward. Train on the W months before month *t*, forecast *t*, slide one month. The same 60 months (2020 to 2024) for every model and window.
+- **Training window:** chosen from the planned windows (6 months, 1, 3, 5 years, all data): 5 years for LR and RF, 3 years for DT, GB and XGBoost. The in-between windows (2, 4, 6, 7 years) were a check only; 4 years is lower by just 0.1 points for RF and LR.
+- **Tuning:** small grids per model; the differences were about 1 point or less (the tree up to 3 points).
+- **Feature check:** removing or adding feature families; past price, past value, lags 2-3 and group dummies changed MAPE by 0.35 points or less, so the 10 features were kept.
+
+## Stage 7: Evaluate
+All choices were frozen on validation (`outputs/frozen_choice.json`) before the 2025 test was scored once.
+
+| Model | Validation MAPE (2020-2024) | Test MAPE (2025) |
+|---|---|---|
+| Seasonal baseline (same month last year) | 30.3% | 27.3% |
+| Last month | 26.5% | 22.1% |
+| Mean of last 6 months | 24.3% | 22.7% |
+| Mean of last 12 months | 24.7% | 22.0% |
+| Linear Regression (Ridge α=100, 5 years) | 22.1% | 19.6% |
+| Decision Tree (depth 5, 3 years) | 23.9% | 23.1% |
+| Gradient Boosting (learning rate 0.03, depth 3, 3 years) | 22.3% | 20.3% |
+| XGBoost (learning rate 0.03, depth 3, λ = 1, 3 years) | 21.9% | 20.2% |
+| **Random Forest (5 years), the chosen model** | **21.6%** | **18.2%** |
+
+- **RQ2: yes.** Random Forest has a 33% smaller error than the seasonal baseline and beats it, and the 6-month mean, in all 12 test months. Bootstrap range of its gain over the seasonal baseline: 6.5 to 12.2 points.
+- **The gain over the simple rules is modest** (about 4 points on the test). A forecast that already knows the following month is no better than the model; three jumpy groups (Cereals, Live meat animals, Sugar) carry 42% of the error, and part of it looks like product mix (value is much easier to forecast for Cereals and Sugar).
+- The results hold with MAE, sMAPE and median error; on RMSE the simple averages are slightly safer.
+
+## RQ1: Watch list
+Monitoring Priority Score = average rank of supplier concentration (HHI, 2025), month-to-month variability (2023-2025) and forecast error (2025 test).
+
+**Watch first:** Live meat animals, Sugar and confectionery, Cereals, Fats and oils, Prepared meat and fish. The top three stay on top under every weighting we tried. Meat is the most concentrated group (57% from Brazil in 2025) but steady and well forecast. India is the top supplier of four groups at once (Sugar, Cereals, Coffee and tea, Vegetables).
+
+## Stages 8 and 9: Deploy and Monitor
+- **Deployment:** a monthly batch report: next month's forecast per group with a likely range from the model's own validation errors, plus the watch list and a one-page memo for analysts. Example: Cereals for March 2026, about 37,800 t (likely range 19,000 to 96,500 t).
+- **Monitoring (Jan to Feb 2026):** MAPE 14.2% and 14.0%, below the 6-month mean, so no retraining alert. Data checks are inside their normal ranges; one real supplier change (Somalia now supplies 43% of live meat animals).
+- **Retraining policy:** refit every month on the frozen window; repeat the window and tuning check every January or after an alert.
+
+## Conclusion and limitations
+- **RQ1:** watch Live meat animals, Sugar and Cereals first; India is a shared single point of risk.
+- **RQ2:** ML beats the seasonal baseline clearly (18.2% vs 27.3%) and the best simple rules modestly; most of what is left is the timing of single large records, which monthly group totals cannot predict.
+- **Limits:** one test year (12 months); the validation months were reused for several choices; 2025 was also looked at by earlier versions of the project; imports only (no local production or stocks); Eid al-Adha is not a feature.
 
 ## Team contributions
 | Member | Contribution |
@@ -33,46 +103,28 @@ Ayat Al Khulaqi (60324670) · Maryam Alkhaldi (60322320) · Haleema Sadia (60328
 | **Haleema Sadia** | **Gradient Boosting and XGBoost** (Notebook 04, 6.4a and 6.4b) |
 | Shared | **Loading, cleaning, food-group choice and EDA:** Ayat built the first version; Maryam extended and refined it and combined both versions into the final notebooks. Also framing, features, the training-window experiment, evaluation, watch list, deployment and monitoring |
 
-## How the project is organised (course lifecycle, Lectures 02 and 11)
-| Notebook | Stages | Main output |
-|---|---|---|
-| `01_frame_acquire_prepare.ipynb` | 1 Frame · 2 Acquire & understand · 3 Prepare | `data/processed/clean_rows_ch01_24.csv.gz` |
-| `02_explore.ipynb` | 4 Explore (food-group choice, regimes, variability, seasonality, concentration, EDA conclusion) | `monthly_groups.csv`, `food_groups.csv`, `outputs/eda_summary.csv` |
-| `03_features.ipynb` | 5 Engineer features | `data/processed/features.csv` |
-| `04_model_validate.ipynb` | 6 Model (baselines and LR: Maryam; DT and RF: Ayat; Gradient Boosting and XGBoost: Haleema) · 7 Evaluate on validation | `outputs/experiment_log.csv`, `validation_results.csv`, `frozen_choice.json` |
-| `05_test_deploy_monitor.ipynb` | 7 Final test (2025) · 8 Deploy & communicate · 9 Monitor & maintain · Limitations · Conclusion · References | `outputs/test_results_2025.csv`, `watch_list.csv`, `forecast_2026_03.csv` |
-
-`src/helpers.py` holds the few functions used by more than one notebook: metrics, the walk-forward loop and the chart style. Charts are saved in `figures/`.
-
-## Data
-Qatar Open Data portal (Planning and Statistics Authority), monthly import records by HS code and country of origin:
-- 2014 to 2018: https://www.data.gov.qa/explore/dataset/qatar-imports-2014-2018/
-- 2019 to 2024: https://www.data.gov.qa/explore/dataset/qatar-imports-2019-2024-copy/ (saved as `qatar-imports-2019-2024.csv`)
-- 2025 to 2026: https://www.data.gov.qa/explore/dataset/qatar-imports-2025-2026/
-
-Put the three CSV files in `data/raw/`. The data is published as open data under the portal's terms of use.
-
-## Method in short
-- **Unit:** one food group (HS chapter) per month; 17 groups chosen in the EDA.
-- **Target:** log of next month's weight. **Horizon:** 1 month.
-- **Features:** last month, mean of the last 6 and 12 months, same month last year, month of year, Ramadan (this month and next), World Cup year, and blockade in force last month. All are known at forecast time.
-- **Validation:** sliding (walk-forward). Train on the W months before month *t*, predict *t*, slide. Same 60 months (2020 to 2024) for every window and model.
-- **Training window:** chosen by lowest validation MAPE among the planned windows (6 months, 1, 3, 5 years and all data): 5 years (RF, LR), 3 years (DT, GB, XGBoost). A finer check with 2, 4, 6 and 7 years shows the same shape; 4 years is lower by only 0.1 points for RF and LR, so the planned choice was kept.
-- **Test:** 2025, walk-forward with the frozen choice, used once. **Monitoring:** Jan to Feb 2026.
-- **Cleaning:** suspected unit errors are found by comparing each row with the typical price from **earlier months only**.
-- **Value check:** value (QR) is also forecast as a second view (Notebook 04, 7.3d; Notebook 05); the main target stays weight.
-
-## How to run
-```bash
-pip install -r requirements.txt
-cd notebooks
-# run 01 -> 02 -> 03 -> 04 -> 05 in order
-# run time: 01 about 1 min, 02 about 1 min, 03 seconds, 04 about 20 to 30 min (9 windows, plus XGBoost), 05 about 3 min
+## Setup and how to run
 ```
-Random seeds are fixed (`SEED = 42` in `src/helpers.py`).
+Qatar_Import_v3_fixed/
+├── data/raw/          the three portal files (included)
+├── data/processed/    built by Notebooks 01-03
+├── notebooks/         01 to 05, run in order
+├── outputs/           results tables and frozen_choice.json
+├── figures/           charts saved by the notebooks
+├── src/helpers.py     metrics, walk-forward loop, chart style
+└── requirements.txt
+```
 
-## Status
-- XGBoost (Notebook 04, 6.4b; Notebook 05 test) runs only where `pip install xgboost` works; without it, the notebooks skip it and use scikit-learn's gradient boosting for the boosting step. XGBoost is tuned in 6.6 (18 settings) and runs on one thread, so its results are the same on every computer.
+1. Python 3.13 or newer (tested with 3.14). Install the packages:
+   ```bash
+   pip install -r requirements.txt
+   ```
+2. Open the notebooks in Jupyter or VS Code (`ipykernel` is in the requirements) and run them in order: **01 → 02 → 03 → 04 → 05**. Each notebook reads the files the one before it saved.
+3. Run time: 01 and 02 about 1 minute each, 03 a few seconds, 04 about 30 to 40 minutes (9 windows, tuning, XGBoost), 05 about 1 to 3 minutes.
+
+- Random seeds are fixed (`SEED = 42` in `src/helpers.py`), so every run gives the same numbers.
+- XGBoost is optional: without `xgboost` installed, Notebooks 04 and 05 skip it. It runs on one thread, so its results are the same on every computer.
+- Every model choice in Notebook 04 uses data up to December 2024 only; Notebook 05 reads every choice from `outputs/frozen_choice.json` and scores 2025 once.
 
 ## Use of generative AI
 As required by the course brief, we acknowledge that we used **Claude (Anthropic)**, a generative AI assistant, during this project. We used it to:
