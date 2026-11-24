@@ -78,14 +78,14 @@ Notebook 03 turns the monthly table into a **modelling table**: one row per food
 - The four level features correlate 0.94 to 0.96 with the target, because big groups stay big; they also correlate 0.93 to 0.995 with each other, so Linear Regression weights should not be read one by one.
 - With the **surprise** (this month above or below its 12-month mean), every feature correlates below 0.15. Most of next month's surprise is not predictable from the past, so we expected models to beat the weak seasonal baseline but gain only modestly over the strong simple rules.
 
-**Kept only for comparison in Stage 6 (not used by the final models):** lags 2 and 3; group dummies; past price per tonne and past value (this month's value would give away the answer, since value = weight × price); hindsight flags for the blockade and COVID periods; and the World Cup as build-up + dip instead of the whole year. In the feature check (Notebook 04, 6.7) none of these gained more than 0.35 points, so the 10 features were kept.
+**Kept only for comparison in Stage 6 (not used by the final models):** lags 2 and 3; group dummies; past price per tonne and past value (this month's value would give away the answer, since value = weight × price); six shipment-pattern ("lumpiness") features (5.3c: last month vs the 12-month mean, the last 3 months vs it, recent jumpiness, months since the last spike, the largest record's share and the number of records, all from earlier months); hindsight flags for the blockade and COVID periods; and the World Cup as build-up + dip instead of the whole year. In the feature check (Notebook 04, 6.7 and 6.7b) none of these gained more than noise for the main model (Random Forest), so the 10 features were kept.
 
 ## Stage 6: Model
 - **Models:** seasonal baseline and simple rules, Linear Regression (Ridge), Decision Tree, Random Forest, Gradient Boosting and XGBoost. One pooled model for all 17 groups.
 - **Validation:** walk-forward. Train on the W months before month *t*, forecast *t*, slide one month. The same 60 months (2020 to 2024) for every model and window.
 - **Training window:** chosen from the planned windows (6 months, 1, 3, 5 years, all data): 5 years for LR and RF, 3 years for DT, GB and XGBoost. The in-between windows (2, 4, 6, 7 years) were a check only; 4 years is lower by just 0.1 points for RF and LR.
 - **Tuning:** small grids per model; the differences were about 1 point or less (the tree up to 3 points).
-- **Feature check:** removing or adding feature families; past price, past value, lags 2-3 and group dummies changed MAPE by 0.35 points or less, so the 10 features were kept.
+- **Feature check (validation only):** removing or adding feature families; past price, past value, lags 2-3 and group dummies changed MAPE by 0.35 points or less. The shipment-pattern features gained the most (LR 22.08 → 21.61%, RF 21.62 → 21.35%), but a bootstrap of the 60 months shows the gain is larger than noise only for Linear Regression (+0.15 to +0.79 points); for Random Forest the range includes 0 (−0.11 to +0.65). So the 10 features were kept, and both price and lumpiness are documented as future work.
 
 ## Stage 7: Evaluate
 All choices were frozen on validation (`outputs/frozen_choice.json`) before the 2025 test was scored once.
@@ -97,7 +97,7 @@ All choices were frozen on validation (`outputs/frozen_choice.json`) before the 
 | Mean of last 6 months | 24.3% | 22.7% |
 | Mean of last 12 months | 24.7% | 22.0% |
 | Linear Regression (Ridge α=100, 5 years) | 22.1% | 19.6% |
-| Decision Tree (depth 5, 3 years) | 23.9% | 23.1% |
+| Decision Tree (depth 5, 3 years) | 23.9% | 23.0% |
 | Gradient Boosting (learning rate 0.03, depth 3, 3 years) | 22.3% | 20.3% |
 | XGBoost (learning rate 0.03, depth 3, λ = 1, 3 years) | 21.9% | 20.2% |
 | **Random Forest (5 years), the chosen model** | **21.6%** | **18.2%** |
@@ -120,6 +120,49 @@ Monitoring Priority Score = average rank of supplier concentration (HHI, 2025), 
 - **RQ1:** watch Live meat animals, Sugar and Cereals first; India is a shared single point of risk.
 - **RQ2:** ML beats the seasonal baseline clearly (18.2% vs 27.3%) and the best simple rules modestly; most of what is left is the timing of single large records, which monthly group totals cannot predict.
 - **Limits:** one test year (12 months); the validation months were reused for several choices; forecasts are slightly low on average (the log forecast gives the typical month); imports only (no local production or stocks); Eid al-Adha is not a feature.
+
+## Comparison: v2 and v4
+The project has two complete versions with the same data, cleaning, validation months and test year. v2 is in `../Qatar Import v2/`, v4 is this folder. Both are free of leakage: every feature is known at forecast time, unit errors are fixed with prices from earlier months only, all choices are made on 2020-2024, and 2025 is scored once with the frozen choice.
+
+**What is different**
+
+| | v2 | v4 |
+|---|---|---|
+| Features | 9: lags and means, month, blockade last month, COVID last month, World Cup year | 10: the same lags, means, month, blockade last month and World Cup year, plus Ramadan this month and next month (no COVID flag) |
+| Models | Seasonal and simple rules, LR, Decision Tree, RF, Gradient Boosting (scikit-learn, Huber loss), XGBoost | The same, plus the 12-month mean; Gradient Boosting is the histogram version |
+| Windows | 6 months, 1, 3, 5 years, all data | The same planned grid, plus 2, 4, 6 and 7 years as a check only |
+| Main model (frozen on validation) | Random Forest, 3 years, depth 6, leaf 1 | Random Forest, 5 years, no depth limit, leaf 5 |
+| Extra analyses | none | feature check with price, value, lags 2-3 and group dummies; "why is the gap small" (7.3c); value as a second view (7.3d) |
+
+**Results (MAPE)**
+
+| Model | v2 validation | v4 validation | v2 test 2025 | v4 test 2025 |
+|---|---|---|---|---|
+| Seasonal baseline | 30.3% | 30.3% | 27.3% | 27.3% |
+| Last month | 26.5% | 26.5% | 22.1% | 22.1% |
+| Mean of last 6 months | 24.3% | 24.3% | 22.7% | 22.7% |
+| Mean of last 12 months | not run | 24.7% | not run | 21.9% |
+| Linear Regression | 21.8% | 22.1% | 19.5% | 19.6% |
+| Decision Tree | 23.9% | 23.9% | 23.0% | 23.0% |
+| Gradient Boosting | 22.0% | 22.3% | 20.7% | 20.3% |
+| XGBoost | 22.0% | 21.9% | **18.5%** | 20.2% |
+| **Random Forest (main model)** | **21.7%** | **21.6%** | **19.6%** | **18.2%** |
+
+| Main model (Random Forest) | v2 | v4 |
+|---|---|---|
+| Gain over the seasonal baseline, 2025 | 7.7 points (bootstrap range 4.8 to 11.2) | 9.1 points (6.5 to 12.2) |
+| Test months better than the seasonal baseline / the 6-month mean | 12 / 9 of 12 | 12 / 12 of 12 |
+| Monitoring, Jan / Feb 2026 | 15.1% / 12.5% | 14.2% / 14.0% |
+| Cereals forecast for March 2026 | about 46,900 t | about 37,800 t |
+| Watch first (RQ1) | Live meat animals, Sugar, Cereals, Fats and oils, Prepared meat and fish | the same five |
+
+**What the comparison shows**
+- **Validation is practically the same.** Every model run in both versions is within 0.35 points (Random Forest 21.7% vs 21.6%). The Ramadan features in v4 and the COVID flag in v2 change little on 2020-2024.
+- **On the 2025 test the v4 main model is better** (18.2% vs 19.6%) and beats the 6-month mean in all 12 months. The bootstrap ranges overlap, so the 1.4-point gap is possibly the luck of 12 months, not a proven improvement. The longer 5-year window and the Ramadan features may help in 2025, but neither was tested on its own.
+- **In v2 XGBoost had the lowest test error (18.5%)** but it was not the main model, because Random Forest was lower on validation. Picking XGBoost after seeing 2025 would be choosing on the test.
+- **The answers to the research questions do not change.** RQ2: in both versions every ML model except the single Decision Tree beats the seasonal baseline by about 7 to 9 points and the best simple rule by about 1.5 to 4 points. RQ1: the same five groups are on the watch list.
+- **The Decision Tree is identical** in both versions (depth 5, 3 years; 23.9% validation, 23.0% test): it uses almost only the 12-month mean and last month, which the two versions share.
+- **The simple rules are identical** in both versions, because the data and cleaning are the same; only the models and features differ.
 
 ## Team contributions
 | Member | Contribution |
