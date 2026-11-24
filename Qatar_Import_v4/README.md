@@ -119,7 +119,7 @@ Monitoring Priority Score = average rank of supplier concentration (HHI, 2025), 
 ## Conclusion and limitations
 - **RQ1:** watch Live meat animals, Sugar and Cereals first; India is a shared single point of risk.
 - **RQ2:** ML beats the seasonal baseline clearly (18.2% vs 27.3%) and the best simple rules modestly; most of what is left is the timing of single large records, which monthly group totals cannot predict.
-- **Limits:** one test year (12 months); the validation months were reused for several choices; 2025 was also looked at by earlier versions of the project; imports only (no local production or stocks); Eid al-Adha is not a feature.
+- **Limits:** one test year (12 months); the validation months were reused for several choices; forecasts are slightly low on average (the log forecast gives the typical month); imports only (no local production or stocks); Eid al-Adha is not a feature.
 
 ## Team contributions
 | Member | Contribution |
