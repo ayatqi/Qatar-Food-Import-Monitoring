@@ -192,7 +192,7 @@ Qatar_Import_v4/
 3. Run time: 01 and 02 about 1 minute each, 03 a few seconds, 04 about 30 to 40 minutes (9 windows, tuning, XGBoost), 05 about 1 to 3 minutes.
 
 - Random seeds are fixed (`SEED = 42` in `src/helpers.py`), so every run gives the same numbers.
-- XGBoost is optional: without `xgboost` installed, Notebooks 04 and 05 skip it. It runs on one thread, so its results are the same on every computer.
+- XGBoost is part of the requirements (the report compares it); if it is missing, Notebooks 04 and 05 skip it instead of failing. It runs on one thread, so its results are the same on every computer.
 - Every model choice in Notebook 04 uses data up to December 2024 only; Notebook 05 reads every choice from `outputs/frozen_choice.json` and scores 2025 once.
 
 ## Use of generative AI

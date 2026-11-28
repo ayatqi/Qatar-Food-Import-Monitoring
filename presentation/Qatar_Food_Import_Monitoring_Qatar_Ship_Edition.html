@@ -252,14 +252,35 @@ h1 { font-size: 96px; }
 .sw.hatch { background: repeating-linear-gradient(45deg, var(--line) 0 3px, transparent 3px 6px); border: 1px solid var(--line); width: 20px; }
 .sw.scale { width: 120px; height: 11px; background: linear-gradient(90deg, var(--sea), var(--bg) 50%, var(--accent)); border: 1px solid var(--line); }
 .chip .sw { margin-right: 6px; vertical-align: 0; }
+
+/* ---------- motion: each slide's parts rise in one after another when the slide opens (desktop only) ---------- */
+@keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+@keyframes pop { 0% { opacity: 0; transform: scale(.94); } 70% { opacity: 1; transform: scale(1.02); } 100% { opacity: 1; transform: none; } }
+@keyframes sail-in { from { transform: translateX(-140px); } to { transform: none; } }
+@keyframes bob { 0%, 100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-3px) rotate(-.6deg); } }
+@keyframes drift { from { transform: translateX(0); } to { transform: translateX(-40px); } }
+@keyframes cell-in { from { opacity: 0; transform: scaleY(.3); } to { opacity: 1; transform: none; } }
+.slide.play > .bar, .slide.play > h1, .slide.play > h2, .slide.play > .lede, .slide.play > .foot, .slide.play > .body > *, .slide.play > .events > *,
+.slide.play > .detail, .slide.play > .takeaway, .slide.play > .scroll-x, .slide.play > div:not(.hero):not(.body):not(.events) {
+  animation: rise .6s cubic-bezier(.2, .7, .2, 1) both; animation-delay: calc(var(--i, 0) * 90ms); }
+.slide.play .takeaway { animation: pop .55s ease-out both; animation-delay: calc(var(--i, 4) * 90ms + 250ms); }
+.slide.play .heat .cell { animation: cell-in .4s ease-out both; animation-delay: calc(var(--c, 0) * 45ms + 300ms); transform-origin: bottom; }
+.slide.play .rank .row { animation: rise .45s ease-out both; animation-delay: calc(var(--r, 0) * 40ms + 250ms); }
+.hero .ship-g { animation: bob 4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.slide.play .hero .ship-g { animation: sail-in 1.6s cubic-bezier(.2, .7, .2, 1) both, bob 4s ease-in-out 1.6s infinite; }
+.hero .waves { animation: drift 6s linear infinite alternate; }
+@media (prefers-reduced-motion: reduce) { .slide.play * , .hero .waves { animation: none !important; } }
+
+/* rubric fix: models table on slide 14 */
+.models-table { font-size: 15.5px !important; } .models-table td { padding: 6px 8px !important; }
+.models-table td:last-child { white-space: nowrap; }
 </style>
 
 <div class="deck">
   <div class="viewport" id="viewport"><div class="stage" id="stage">
 
   <!-- 1 -->
-  <section class="slide title-slide" data-stage="0" data-who="Ayat">
-    <div class="hero" aria-hidden="true"></div>
+  <section class="slide title-slide" data-stage="0" data-who="Haleema">
     <div class="bar"><span class="eyebrow">DSAI 5101 · Group 3 · Fall 2026</span><span class="eyebrow">Qatar Open Data · Jan 2014 to Feb 2026</span></div>
     <div style="display:flex;flex-direction:column;gap:16px">
       <span class="ar" lang="ar">مراقبة واردات الغذاء في قطر</span>
@@ -267,15 +288,15 @@ h1 { font-size: 96px; }
       <p class="lede" style="max-width:40ch">About 90% of Qatar's food is imported. Which food groups should Qatar watch first, and can ML forecast next month's cargo?</p>
     </div>
     <div class="who3">
-      <div><b>Ayat Al Khulaqi</b><span class="note">Slides 1-6, 19-20 · frame, data, deploy</span></div>
-      <div><b>Haleema Sadia</b><span class="note">Slides 7-12 · exploratory analysis</span></div>
-      <div><b>Maryam Alkhaldi</b><span class="note">Slides 13-18 · models and results</span></div>
+      <div><b>Haleema Sadia</b><span class="note">Slides 1-7 · the question, the data, first findings</span></div>
+      <div><b>Maryam Alkhaldi</b><span class="note">Slides 8-14 · exploration and modelling</span></div>
+      <div><b>Ayat Al Khulaqi</b><span class="note">Slides 15-21 · results, watch list, conclusion</span></div>
     </div>
-    <template class="notes-src"><b>Ayat (15 s).</b> We are Group 3. Our project asks two practical questions about Qatar's food imports: which food groups need closer monitoring, and can machine learning forecast next month's imports. Use the arrow keys to move; most charts can be clicked.</template>
+    <template class="notes-src"><b>Haleema (25 s).</b> Picture Hamad Port at dawn: a ship coming in with barley, sugar, frozen meat and live sheep. About 90 percent of what Qatar eats arrives from abroad. We ask two questions: which food groups should Qatar watch most closely, and can machine learning tell how much will arrive next month? I&#x27;m Haleema, and with Maryam and Ayat we&#x27;ll take you from 1.7 million customs rows to a monthly report an analyst can use.</template>
   </section>
 
   <!-- 2 -->
-  <section class="slide" data-stage="1" data-who="Ayat">
+  <section class="slide" data-stage="1" data-who="Haleema">
     <div class="bar"><span class="eyebrow"><b>Stage 1</b> · Frame</span><span class="boxes"></span></div>
     <h2>Two questions for one user: the food-import analyst</h2>
     <div class="body cols-2e">
@@ -292,12 +313,12 @@ h1 { font-size: 96px; }
         <p class="note" style="margin:0"><b>MAPE</b>, so every group counts equally</p>
       </div>
     </div>
-    <div class="foot"><span>Ayat · Stage 1 Frame</span><span>Validation 2020-2024 · test 2025, opened once · monitoring Jan-Feb 2026</span></div>
-    <template class="notes-src"><b>Ayat (25 s).</b> Each month an analyst picks which food groups get a closer sourcing review; they cannot review everything. We choose models by MAPE because the groups differ about 50 times in size; MAE and RMSE are reported too. Our user is a food-import analyst. RQ1: which groups need closer monitoring. RQ2: can ML forecast next month's weight better than the same month last year. We also have to beat a simple average, otherwise ML adds nothing.</template>
+    <div class="foot"><span>Haleema · Stage 1 Frame</span><span>Validation 2020-2024 · test 2025, opened once · monitoring Jan-Feb 2026</span></div>
+    <template class="notes-src"><b>Haleema (30 s).</b> Our user is a food-import analyst. Every month they choose which groups deserve a closer look, and they can&#x27;t check everything. RQ1: which groups are most exposed, because they depend on few countries, swing a lot, or are hard to forecast? RQ2: can machine learning forecast next month better than &#x27;same month last year&#x27;? To be strict, it must also beat a plain 6- or 12-month average. We judge with MAPE, a percentage error, so a small group counts as much as cereals.</template>
   </section>
 
   <!-- 3 -->
-  <section class="slide" data-stage="1" data-who="Ayat">
+  <section class="slide" data-stage="1" data-who="Haleema">
     <div class="bar"><span class="eyebrow"><b>Stage 1</b> · Frame · why this matters</span><span class="boxes"></span></div>
     <h2>5 June 2017: a third of Qatar's food had to be replaced</h2>
     <div class="body cols-2">
@@ -314,12 +335,12 @@ h1 { font-size: 96px; }
         <div class="takeaway">Depending on one or two countries is a <b>real</b> risk. The four countries' share was still only <b>9%</b> in 2023-24.</div>
       </div>
     </div>
-    <div class="foot"><span>Ayat · Stage 1 Frame</span><span>Clean food rows of the 17 groups, 2014-2024 (2025 is the locked test year)</span></div>
-    <template class="notes-src"><b>Ayat (25 s).</b> On 5 June 2017 Saudi Arabia, the UAE, Bahrain and Egypt closed their borders. In our data those four supplied 32 percent of food weight, and almost nothing a few months later. Turkey, Oman and Iran replaced them. That is why concentration matters.</template>
+    <div class="foot"><span>Haleema · Stage 1 Frame</span><span>Clean food rows of the 17 groups, 2014-2024 (2025 is the locked test year)</span></div>
+    <template class="notes-src"><b>Haleema (30 s).</b> Why it matters: on 5 June 2017, Saudi Arabia, the UAE, Bahrain and Egypt closed their borders. In our data they supplied about 32 percent of Qatar&#x27;s food by weight. Follow the maroon line: within weeks, almost zero. Turkey, Oman and Iran stepped in. Even after the 2021 Al-Ula agreement, those four were back to only 9 percent. Depending on a few countries is not a theory; it already happened.</template>
   </section>
 
   <!-- 4 -->
-  <section class="slide" data-stage="2" data-who="Ayat">
+  <section class="slide" data-stage="2" data-who="Haleema">
     <div class="bar"><span class="eyebrow"><b>Stages 2-3</b> · Acquire &amp; prepare</span><span class="boxes"></span></div>
     <h2>A reporting change looked like a 50% jump in trade</h2>
     <div class="body cols-2">
@@ -332,18 +353,19 @@ h1 { font-size: 96px; }
       <div class="panel">
         <div class="funnel" id="funnel"></div>
         <ul class="note" style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px">
+          <li><b>Source:</b> Planning and Statistics Authority, Qatar Open Data portal: 3 files, <b>1.73 million rows</b>, Jan 2014 - Feb 2026</li>
           <li><b>62,000 codes</b> lost a leading zero</li>
           <li><b>208 unit errors</b> fixed with earlier prices only</li>
           <li><b>158 → 146</b> country names</li>
         </ul>
       </div>
     </div>
-    <div class="foot"><span>Ayat · Stages 2-3</span><span>The 50,000 QR rule removes 23,211 rows but only 1.8% of 2024-26 food weight</span></div>
-    <template class="notes-src"><b>Ayat (30 s).</b> Other fixes: live sheep "01041090" read as "1041090", so about 62,000 codes lost their leading zero; 208 rows were priced over 50 times below normal, for example broilers at 0.06 QR per kilo; and spellings like "Ukrania" were merged. Before changing anything we checked the raw data. Rows per month jump by half in January 2024, but that is a reporting change. Press the button: applying the same 50,000 rial rule to every year removes the jump and only 1.8 percent of the weight. Unit errors are fixed with prices known before that month, so later data never cleans earlier data.</template>
+    <div class="foot"><span>Haleema · Stages 2-3</span><span>The 50,000 QR rule removes 23,211 rows but only 1.8% of 2024-26 food weight</span></div>
+    <template class="notes-src"><b>Haleema (35 s).</b> Our data is open: three files from the Planning and Statistics Authority&#x27;s portal, 1.7 million customs rows from January 2014 to February 2026. But in January 2024 the rows jump by half. Did Qatar import 50 percent more food? No: the portal started listing smaller shipments. One 50,000-riyal rule for every year removes that fake jump, and only 1.8 percent of the weight. We also repaired 62,000 product codes and 208 unit errors, using only earlier prices. Result: 17 food groups over 146 months.</template>
   </section>
 
   <!-- 5 -->
-  <section class="slide" data-stage="4" data-who="Ayat">
+  <section class="slide" data-stage="4" data-who="Haleema">
     <div class="bar"><span class="eyebrow"><b>Stage 4</b> · Explore · let the data flag months first</span><span class="boxes"></span></div>
     <h2>Most "unusual" months were one grain ship, early or late</h2>
     <div class="body cols-2">
@@ -360,19 +382,19 @@ h1 { font-size: 96px; }
         <div class="takeaway">Without Cereals only <b>6</b> months stand out, each a <b>documented event</b>.</div>
       </div>
     </div>
-    <div class="foot"><span>Ayat · Stage 4 Explore</span><span>2014-2024, 17 food groups</span></div>
-    <template class="notes-src"><b>Ayat (25 s).</b> The rule: a month is unusual if it is more than 20% from the median of the 13 months around it. We did not start from the events we already knew. A simple rule flags 33 unusual months, and in 31 of them Cereals moved most: one barley or wheat ship more or less. Press "Set Cereals aside": only six months remain, and each one is a real event.</template>
+    <div class="foot"><span>Haleema · Stage 4 Explore</span><span>2014-2024, 17 food groups</span></div>
+    <template class="notes-src"><b>Haleema (25 s).</b> Then we let the data point at strange months: anything more than 20 percent away from its neighbours. Thirty-three months light up, and 31 of them are Cereals: one grain ship arriving early or late. Set Cereals aside, and only six remain.</template>
   </section>
 
   <!-- 6 -->
-  <section class="slide" data-stage="4" data-who="Ayat">
+  <section class="slide" data-stage="4" data-who="Haleema">
     <div class="bar"><span class="eyebrow"><b>Stage 4</b> · Explore · the events behind the six months</span><span class="boxes"></span></div>
     <h2>Five real events, only one known in advance</h2>
     <div class="events" id="events"></div>
     <div class="detail" id="eventDetail"></div>
     <div class="takeaway" style="margin-top:auto">A forecast may only use what was known: the blockade enters as <b>"in force last month"</b>.</div>
-    <div class="foot"><span>Ayat · Stage 4 Explore</span><span>Sources in Notebook 02 (news, PSA population data, India's DGFT notices)</span></div>
-    <template class="notes-src"><b>Ayat (25 s).</b> Click through the five events. The blockade, the 2020 stock-building, the 2021 population drop and India's sugar limits were surprises; only the World Cup was scheduled. So only the World Cup is a feature for the month itself.</template>
+    <div class="foot"><span>Haleema · Stage 4 Explore</span><span>Sources in Notebook 02 (news, PSA population data, India's DGFT notices)</span></div>
+    <template class="notes-src"><b>Haleema (30 s).</b> Each of those six matches a real event: the blockade, stockpiling in 2020, the COVID population drop in 2021, the World Cup, and India&#x27;s sugar limits. Only the World Cup was known in advance. So our rule: a forecast may only use what was known at the time, and the blockade enters only as &#x27;was it in force last month&#x27;.</template>
   </section>
 
   <!-- 7 -->
@@ -393,11 +415,11 @@ h1 { font-size: 96px; }
       </div>
     </div>
     <div class="foot"><span>Haleema · Stage 4 Explore</span><span>2014-2024 · log scale on the horizontal axis</span></div>
-    <template class="notes-src"><b>Haleema (25 s).</b> Swing is the standard deviation of the month-to-month change; dot size is average tonnes. Why are some groups so jumpy? Groups with few records per month swing much more, correlation minus 0.88. Cereals and live animals arrive in a few very large shipments. That told us to use percentage error and to expect these groups to be hard.</template>
+    <template class="notes-src"><b>Haleema (25 s).</b> Groups that arrive in a few large shipments, like live animals and cereals, swing almost 80 percent month to month; groups of many small records, like vegetables, about 13. The correlation is minus 0.88. So we measure error in percent, and expect these three red groups to stay hard. Maryam will show you what else the data was hiding.</template>
   </section>
 
   <!-- 8 -->
-  <section class="slide" data-stage="4" data-who="Haleema">
+  <section class="slide" data-stage="4" data-who="Maryam">
     <div class="bar"><span class="eyebrow"><b>Stage 4</b> · Explore · seasonality</span><span class="boxes"></span></div>
     <h2>Seasonality is weak, but Ramadan moves imports</h2>
     <div class="body" style="grid-template-columns:1fr 250px">
@@ -412,12 +434,12 @@ h1 { font-size: 96px; }
         <div class="takeaway">Ramadan moves 11 days a year, so it gets <b>its own feature</b>.</div>
       </div>
     </div>
-    <div class="foot"><span>Haleema · Stage 4 Explore</span><span>Right column: % above a normal month in the month before Ramadan</span></div>
-    <template class="notes-src"><b>Haleema (25 s).</b> Seasonality is mild: most groups stay within 5 to 10 percent of normal. But the month before Ramadan is above normal for 12 of 17 groups. Ramadan moves about 11 days each year, so we built Ramadan features instead of trusting the month number.</template>
+    <div class="foot"><span>Maryam · Stage 4 Explore</span><span>Right column: % above a normal month in the month before Ramadan</span></div>
+    <template class="notes-src"><b>Maryam (30 s).</b> Thank you, Haleema. Food imports are less seasonal than you might expect: most months stay within 5 to 10 percent of normal. But look at the last column: in the month before Ramadan, 12 of 17 groups import more, bakery products by 22 percent. Ramadan moves about 11 days a year, so the month number can&#x27;t follow it. That&#x27;s why Ramadan got its own feature.</template>
   </section>
 
   <!-- 9 -->
-  <section class="slide" data-stage="4" data-who="Haleema">
+  <section class="slide" data-stage="4" data-who="Maryam">
     <div class="bar"><span class="eyebrow"><b>Stage 4</b> · Explore · which past predicts the next month</span><span class="boxes"></span></div>
     <h2>Averages beat single months</h2>
     <div class="body cols-2">
@@ -432,12 +454,12 @@ h1 { font-size: 96px; }
         <div class="takeaway"><b>9 of 17</b> groups moved over 25%: test <b>how much history</b> to use.</div>
       </div>
     </div>
-    <div class="foot"><span>Haleema · Stage 4 Explore</span><span>All groups: 12-month mean 24.5% · 6-month mean 25.0% · last month 26.5% · same month last year 29.8%</span></div>
-    <template class="notes-src"><b>Haleema (25 s).</b> Which simple rule forecasts best? Over all groups the 12-month average, then the 6-month average. The same month last year is never the best for any group: pick a group from the list to check. And the level has moved a lot since 2014, so we test how much history to use.</template>
+    <div class="foot"><span>Maryam · Stage 4 Explore</span><span>All groups: 12-month mean 24.5% · 6-month mean 25.0% · last month 26.5% · same month last year 29.8%</span></div>
+    <template class="notes-src"><b>Maryam (25 s).</b> Which part of the past predicts next month best? Of four simple rules, &#x27;same month last year&#x27; is the worst, and a plain 12-month average wins. And 9 of 17 groups moved more than 25 percent since 2014, so we had to test how much history a model should see.</template>
   </section>
 
   <!-- 10 -->
-  <section class="slide" data-stage="4" data-who="Haleema">
+  <section class="slide" data-stage="4" data-who="Maryam">
     <div class="bar"><span class="eyebrow"><b>Stage 4</b> · Explore · supplier concentration</span><span class="boxes"></span></div>
     <h2>Some groups hang on one country</h2>
     <div class="body cols-2">
@@ -454,12 +476,12 @@ h1 { font-size: 96px; }
         <div class="takeaway">Sugar became <b>more</b> concentrated (HHI 0.24 → 0.53); Live animals much less (0.72 → 0.16).</div>
       </div>
     </div>
-    <div class="foot"><span>Haleema · Stage 4 Explore</span><span>India is the top supplier of 4 groups at once</span></div>
-    <template class="notes-src"><b>Haleema (25 s).</b> HHI is the sum of squared country shares; 1 means a single country. For RQ1 we measured concentration. Switch between before the blockade and 2022 to 2024: sugar now gets 72 percent from India, meat 52 percent from Brazil, while live animals and dairy became much less concentrated.</template>
+    <div class="foot"><span>Maryam · Stage 4 Explore</span><span>India is the top supplier of 4 groups at once</span></div>
+    <template class="notes-src"><b>Maryam (25 s).</b> Now concentration, the first measure for RQ1. Sugar gets 72 percent of its weight from India, meat 52 percent from Brazil. After the blockade, sugar&#x27;s HHI more than doubled, from 0.24 to 0.53. India leads four groups at once.</template>
   </section>
 
   <!-- 11 -->
-  <section class="slide" data-stage="4" data-who="Haleema">
+  <section class="slide" data-stage="4" data-who="Maryam">
     <div class="bar"><span class="eyebrow"><b>Stage 4</b> · Explore · concentration is a real risk</span><span class="boxes"></span></div>
     <h2>India's sugar limits: 87% → 38% of Qatar's sugar</h2>
     <div class="body cols-2">
@@ -472,12 +494,12 @@ h1 { font-size: 96px; }
         <div class="takeaway">One country's decision moved half of a group's supply: <b>concentration</b> is a watch-list measure.</div>
       </div>
     </div>
-    <div class="foot"><span>Haleema · Stage 4 Explore</span><span>2019-2024 · clean food rows</span></div>
-    <template class="notes-src"><b>Haleema (25 s).</b> The risk is real. India supplied about 87 percent of our sugar until mid-2023. After its export limits were made indefinite, its share fell to 38 percent by the end of 2024, and other suppliers had to fill the gap.</template>
+    <div class="foot"><span>Maryam · Stage 4 Explore</span><span>2019-2024 · clean food rows</span></div>
+    <template class="notes-src"><b>Maryam (25 s).</b> Here is that risk, live. India supplied about 87 percent of Qatar&#x27;s sugar until mid-2023. Then India made its export limits indefinite, and by the end of 2024 its share was 38 percent. One policy in one country moved half a group&#x27;s supply. That&#x27;s why concentration is on our watch list.</template>
   </section>
 
   <!-- 12 -->
-  <section class="slide" data-stage="5" data-who="Haleema">
+  <section class="slide" data-stage="5" data-who="Maryam">
     <div class="bar"><span class="eyebrow"><b>Stage 4 → 5</b> · from findings to choices</span><span class="boxes"></span></div>
     <h2>Every modelling choice comes from the EDA</h2>
     <div class="scroll-x">
@@ -493,8 +515,8 @@ h1 { font-size: 96px; }
       </tbody>
     </table>
     </div>
-    <div class="foot" style="margin-top:auto"><span>Haleema · Stages 4-5</span><span>10 features, all known at the end of the month before</span></div>
-    <template class="notes-src"><b>Haleema (20 s).</b> This table is the bridge to modelling. Each EDA finding turned into one choice: the features, the metric, the window experiment and the watch list.</template>
+    <div class="foot" style="margin-top:auto"><span>Maryam · Stages 4-5</span><span>10 features, all known at the end of the month before</span></div>
+    <template class="notes-src"><b>Maryam (25 s).</b> This table is our bridge from exploring to modelling. Shipment noise gave us averages as features. Surprise events gave us the &#x27;last month&#x27; rule. Lumpy groups gave us percentage error. Ramadan got its features, moving levels a window test, and concentration a place on the watch list. Nothing is there out of habit.</template>
   </section>
 
   <!-- 13 -->
@@ -522,30 +544,38 @@ df["mean6"] = w.transform(
       </div>
     </div>
     <div class="foot"><span>Maryam · Stages 5-6</span><span>src/helpers.py · walk_forward()</span></div>
-    <template class="notes-src"><b>Maryam (25 s).</b> The features: last month, 6- and 12-month means, same month last year, month, Ramadan this and next month, World Cup year, blockade last month. A random split would train on the future, so we use walk-forward. Our strictest rule: a feature is allowed only if a forecaster knew it at the end of the previous month. In code that is shift one before every average. Move the slider: to predict a month we train only on the years before it, then slide forward. 2025 stays locked.</template>
+    <template class="notes-src"><b>Maryam (30 s).</b> Our strictest rule: use only what was known at the end of last month. In code, that&#x27;s shift(1) before every average, checked automatically. We never split at random, which would let the model peek at the future. Instead we walk forward: train on the years before a month, predict it, slide on, for all 60 months from 2020 to 2024. The 2025 test stays locked.</template>
   </section>
 
   <!-- 14 -->
   <section class="slide" data-stage="6" data-who="Maryam">
-    <div class="bar"><span class="eyebrow"><b>Stage 6</b> · Model · how much history?</span><span class="boxes"></span></div>
-    <h2>Not too short, not everything: 3-5 years</h2>
+    <div class="bar"><span class="eyebrow"><b>Stage 6</b> · Model · five models, how much history?</span><span class="boxes"></span></div>
+    <h2>Five models, each trained on 3-5 years</h2>
     <div class="body cols-2">
       <div class="panel">
         <div class="bar"><span class="ctitle">Validation MAPE by window (%)</span><div class="controls" id="winToggles"></div></div>
         <div class="chart"><canvas id="cWindows"></canvas></div>
       </div>
-      <div class="panel" style="justify-content:center;gap:16px">
-        <div class="takeaway"><b>6 months:</b> too few rows</div>
-        <div class="takeaway"><b>All data:</b> never best</div>
-        <div class="takeaway"><b>Chosen:</b> 5 years for RF and LR, 3 years for the others</div>
+      <div class="panel" style="justify-content:center;gap:12px">
+        <table class="map-table models-table">
+          <thead><tr><th>Model</th><th>Why we tried it</th><th>Window</th></tr></thead>
+          <tbody>
+            <tr><td>Linear Regression</td><td>Blends the simple rules; easy to explain</td><td>5 years</td></tr>
+            <tr><td>Decision Tree</td><td>Readable if-then rules</td><td>3 years</td></tr>
+            <tr><td>Random Forest</td><td>200 averaged trees: stable, non-linear</td><td>5 years</td></tr>
+            <tr><td>Gradient Boosting</td><td>Each tree fixes the last one's errors</td><td>3 years</td></tr>
+            <tr><td>XGBoost</td><td>Boosting with extra regularisation</td><td>3 years</td></tr>
+          </tbody>
+        </table>
+        <div class="takeaway"><b>6 months:</b> too few rows · <b>all data:</b> never best · small tuning grid per model, same 60 months</div>
       </div>
     </div>
     <div class="foot"><span>Maryam · Stage 6 Model</span><span>Dashed line: best simple rule (6-month mean, 24.3%)</span></div>
-    <template class="notes-src"><b>Maryam (25 s).</b> We tested five windows. Six months is too little for Linear Regression and the tree; all data is never best either, because the old years have out-of-date levels. Three to five years is the sweet spot. Click a model name to hide or show it.</template>
+    <template class="notes-src"><b>Maryam (35 s).</b> We compared five models with those simple rules. Linear Regression blends the rules; a Decision Tree gives readable if-then rules; a Random Forest averages 200 trees for stability; Gradient Boosting and XGBoost add trees that fix each other&#x27;s errors. Each got a small tuning grid on the same 60 months. On history: six months is too few rows, and all data never wins, because pre-blockade Qatar was different. Three to five years it is. Then everything was frozen. Ayat, over to you.</template>
   </section>
 
   <!-- 15 -->
-  <section class="slide" data-stage="7" data-who="Maryam">
+  <section class="slide" data-stage="7" data-who="Ayat">
     <div class="bar"><span class="eyebrow"><b>Stage 7</b> · Evaluate · RQ2</span><span class="boxes"></span></div>
     <h2>Random Forest cuts the error by a third</h2>
     <div class="body cols-2">
@@ -564,12 +594,12 @@ df["mean6"] = w.transform(
 
       </div>
     </div>
-    <div class="foot"><span>Maryam · Stage 7 Evaluate</span><span>All choices frozen on validation; 2025 scored once</span></div>
-    <template class="notes-src"><b>Maryam (30 s).</b> The answer to RQ2, on the 2025 test year we opened once. Same month last year: 27.3 percent. Random Forest: 18.2, about a third smaller, and better in all 12 months. Toggle to validation: the ranking is the same. To be honest, the 12-month average already gets 21.9, so the gain over simple rules is about four points.</template>
+    <div class="foot"><span>Ayat · Stage 7 Evaluate</span><span>All choices frozen on validation; 2025 scored once</span></div>
+    <template class="notes-src"><b>Ayat (35 s).</b> Thank you, Maryam. The 2025 test year, opened once. &#x27;Same month last year&#x27; misses by 27.3 percent; our Random Forest by 18.2, a third less, and it wins all 12 months. Resampling the months, the gain stays between 6.5 and 12 points. But honestly, a 12-month average already reaches 21.9, so machine learning adds about 4 points beyond common sense. Real, but modest.</template>
   </section>
 
   <!-- 16 -->
-  <section class="slide" data-stage="7" data-who="Maryam">
+  <section class="slide" data-stage="7" data-who="Ayat">
     <div class="bar"><span class="eyebrow"><b>Stage 7</b> · Evaluate · error analysis</span><span class="boxes"></span></div>
     <h2>The model follows the level, not the next ship</h2>
     <div class="body cols-2">
@@ -586,12 +616,12 @@ df["mean6"] = w.transform(
         <div class="takeaway">The baseline copies last year's spikes; the forest <b>smooths</b> them.</div>
       </div>
     </div>
-    <div class="foot"><span>Maryam · Stage 7 Evaluate</span><span>Pick any of the 17 groups</span></div>
-    <template class="notes-src"><b>Maryam (25 s).</b> All 30 largest misses are over-predictions after a huge month, 26 of them in Cereals, Live meat animals and Sugar. Pick a group. Cereals: the baseline copies last year's spikes into the wrong months, the forest follows the level. Every one of the 30 biggest misses is a huge month followed by a normal one. Even a forecast that knows next month only gets 22.5 percent, so most of what is left is not in monthly totals.</template>
+    <div class="foot"><span>Ayat · Stage 7 Evaluate</span><span>Pick any of the 17 groups</span></div>
+    <template class="notes-src"><b>Ayat (30 s).</b> Why only 4 points? Look at Cereals. Reality, in black, jumps up and down. The seasonal baseline, in gold, copies last year&#x27;s spikes into the wrong months. Our forest, in maroon, follows the level: it misses single huge ships but never invents them. Even a forecast that cheats by knowing next month only reaches 22.5 percent. What&#x27;s left is ship timing, which monthly totals cannot see.</template>
   </section>
 
   <!-- 17 -->
-  <section class="slide" data-stage="7" data-who="Maryam">
+  <section class="slide" data-stage="7" data-who="Ayat">
     <div class="bar"><span class="eyebrow"><b>Stage 7</b> · Evaluate · testing the professor's ideas</span><span class="boxes"></span></div>
     <h2>Price and lumpiness features: within noise</h2>
     <div class="body cols-2e">
@@ -605,12 +635,12 @@ df["mean6"] = w.transform(
         <div class="takeaway">Only <b>Linear Regression</b> gains clearly; the forest's range crosses zero.</div>
       </div>
     </div>
-    <div class="foot"><span>Maryam · Stage 7 Evaluate</span><span>Price per tonne = total value / total weight (value-weighted harmonic mean of record prices); all built from earlier months</span></div>
-    <template class="notes-src"><b>Maryam (25 s).</b> We tested the suggested features on validation only. Past price helps the forest a little and hurts Linear Regression. The shipment-pattern features give the biggest gain, but when we resample the 60 months, only Linear Regression's gain stays above zero. A gain the size of noise is not a reason to change the model.</template>
+    <div class="foot"><span>Ayat · Stage 7 Evaluate</span><span>Price per tonne = total value / total weight (value-weighted harmonic mean of record prices); all built from earlier months</span></div>
+    <template class="notes-src"><b>Ayat (25 s).</b> We also tried two extra features: price per tonne, and how lumpy recent months were. Lumpiness helped most, but when we resampled the 60 months, only Linear Regression&#x27;s gain stayed above zero. For the Random Forest it could be luck, so we kept the simpler model and did not touch the test again.</template>
   </section>
 
   <!-- 18 -->
-  <section class="slide" data-stage="8" data-who="Maryam">
+  <section class="slide" data-stage="8" data-who="Ayat">
     <div class="bar"><span class="eyebrow"><b>RQ1</b> · the watch list</span><span class="boxes"></span></div>
     <h2>Watch Live animals, Sugar and Cereals first</h2>
     <div class="body cols-2e">
@@ -624,8 +654,8 @@ df["mean6"] = w.transform(
       </div>
       <div class="panel"><div class="rank" id="rank"></div></div>
     </div>
-    <div class="foot"><span>Maryam · RQ1</span><span>HHI 2025 · variability 2023-2025 · forecast error on the 2025 test</span></div>
-    <template class="notes-src"><b>Maryam (25 s).</b> We rank each group on concentration, monthly swings and forecast error and average the ranks. Drag the sliders: whatever weights you choose, live meat animals, sugar and cereals stay on top. Meat is the most concentrated group, but it is steady, so it only rises if concentration gets a large weight.</template>
+    <div class="foot"><span>Ayat · RQ1</span><span>HHI 2025 · variability 2023-2025 · forecast error on the 2025 test</span></div>
+    <template class="notes-src"><b>Ayat (30 s).</b> Back to RQ1. We ranked every group on supplier concentration, swings and forecast error, and averaged the ranks. Live meat animals, Sugar and Cereals come out on top, whatever weights you choose. Meat is the most concentrated, 57 percent from Brazil in 2025, but steady and easy to forecast, so it sits just below the cut.</template>
   </section>
 
   <!-- 19 -->
@@ -645,7 +675,7 @@ df["mean6"] = w.transform(
       </div>
     </div>
     <div class="foot"><span>Ayat · Stages 8-9</span><span>Monthly refit on the frozen window; repeat the window and tuning check every January</span></div>
-    <template class="notes-src"><b>Ayat (25 s).</b> In practice this is a monthly batch report. For March 2026 the analyst sees each forecast with its likely range: Cereals could be anywhere from 19 to 96 thousand tonnes, so a 25 percent drop is not a warning. On the two new months the model stays below the 6-month average: no retraining, but a watch-list review for live animals.</template>
+    <template class="notes-src"><b>Ayat (30 s).</b> The analyst gets a monthly report: a forecast and a likely range per group. Cereals for March 2026: about 37,800 tonnes, but 19,000 to 96,000 is normal. On new data, January and February 2026, the error was about 14 percent, still better than the simple average. And one alert fired: Somalia now supplies 43 percent of live meat animals.</template>
   </section>
 
   <!-- 20 -->
@@ -664,11 +694,11 @@ df["mean6"] = w.transform(
       </div>
     </div>
     <div class="foot"><span>Ayat · Conclusion</span><span>github.com/ayatqi/Qatar-Food-Import-Monitoring</span></div>
-    <template class="notes-src"><b>Ayat (30 s).</b> To conclude. RQ1: watch live meat animals, sugar and cereals first. RQ2: yes, ML beats the seasonal baseline, 18.2 against 27.3 percent, but only about four points beyond a simple average. What we learned: look before modelling, use only what was known, and always compare with an honest baseline.</template>
+    <template class="notes-src"><b>Ayat (30 s).</b> So: RQ1, watch Live meat animals, Sugar and Cereals, and keep an eye on India. RQ2, machine learning beats the seasonal baseline, 18.2 against 27.3 percent, but only about 4 points beyond an honest average: it supports analysts, it doesn&#x27;t replace them. Limits: one test year, shocks nobody can foresee, and imports are not consumption. Our lessons: look before you model, use only what was known, and beat an honest baseline.</template>
   </section>
 
   <!-- 21 -->
-  <section class="slide title-slide" data-stage="0" data-who="All">
+  <section class="slide title-slide" data-stage="0" data-who="Ayat">
     <div class="hero" aria-hidden="true"></div>
     <div class="bar"><span class="eyebrow">DSAI 5101 · Group 3</span><span class="eyebrow">Thank you</span></div>
     <span class="ar" lang="ar">شكراً لكم</span>
@@ -678,7 +708,7 @@ df["mean6"] = w.transform(
       <div><b>Maryam Alkhaldi</b><span class="note">EDA, features, validation, baselines, Linear Regression</span></div>
       <div><b>Haleema Sadia</b><span class="note">Gradient Boosting, XGBoost, evaluation, monitoring</span></div>
     </div>
-    <template class="notes-src"><b>All.</b> Likely questions: Why MAPE? (groups differ about 50 times in size.) Why not a random split? (it trains on the future.) Why not the price features? (gain within noise for the main model.)</template>
+    <template class="notes-src"><b>Ayat (Q&amp;A).</b> Thank you. Our ship has reached Hamad Port, and we&#x27;d be happy to take your questions. (Team: each answers on their own slides first, in two or three sentences. Likely questions: Why MAPE? The groups differ about 50 times in size. Why not a random split? It would train on the future. Why not keep the price features? Their gain was within noise for the main model.)</template>
   </section>
 
   </div>
@@ -746,7 +776,7 @@ function base(extra = {}) {
   Chart.defaults.font.family = css("--font-body");
   Chart.defaults.font.size = 15;
   Chart.defaults.color = muted;
-  return Object.assign({ responsive: true, maintainAspectRatio: false, animation: { duration: 350 },
+  return Object.assign({ responsive: true, maintainAspectRatio: false, animation: { duration: 900, easing: "easeOutQuart" },
     plugins: { legend: { display: false }, tooltip: { backgroundColor: ink, titleColor: css("--surface"), bodyColor: css("--surface"), padding: 8 } },
     scales: { x: { grid: { color: line, drawTicks: false }, border: { color: line }, ticks: { color: muted } },
               y: { grid: { color: line, drawTicks: false }, border: { display: false }, ticks: { color: muted } } } }, extra);
@@ -974,7 +1004,7 @@ function buildHeat() {
     return `color-mix(in oklab, ${t >= 0 ? "var(--accent)" : "var(--sea)"} ${pct}%, var(--bg))`; };
   const draw = byRam => { const gs = D.groups.slice().sort(byRam ? (a, b) => S.ramadan[b] - S.ramadan[a] : (a, b) => a.localeCompare(b));
     el.innerHTML = `<span></span>${MONTHS.map(m => `<span class="h">${m}</span>`).join("")}<span class="h">Ramadan</span>` +
-      gs.map(g => `<span class="gname" title="${g}">${g}</span>` + S.index[g].map((v, i) => `<span class="cell" style="background:${color(v)}" data-t="${g} · ${MONTHS[i]}: ${v.toFixed(2)} (${v >= 1 ? "+" : ""}${Math.round((v - 1) * 100)}% vs normal)"></span>`).join("") +
+      gs.map(g => `<span class="gname" title="${g}">${g}</span>` + S.index[g].map((v, i) => `<span class="cell" style="--c:${i};background:${color(v)}" data-t="${g} · ${MONTHS[i]}: ${v.toFixed(2)} (${v >= 1 ? "+" : ""}${Math.round((v - 1) * 100)}% vs normal)"></span>`).join("") +
         `<span class="ram" style="color:${S.ramadan[g] > 0 ? "var(--accent)" : "var(--muted)"}">${S.ramadan[g] > 0 ? "+" : ""}${S.ramadan[g].toFixed(0)}%</span>`).join("");
     el.querySelectorAll(".cell").forEach(c => { c.onmousemove = e => showTip(e, c.dataset.t); c.onmouseleave = hideTip; }); };
   btn.onclick = () => { const on = btn.getAttribute("aria-pressed") !== "true"; btn.setAttribute("aria-pressed", String(on)); draw(on); };
@@ -1004,7 +1034,7 @@ function buildRank() {
     const tot = a + b + c || 1;
     const sc = W.map((x, i) => ({ ...x, s: (a * rH[i] + b * rV[i] + c * rE[i]) / tot })).sort((p, q) => q.s - p.s);
     document.getElementById("rank").innerHTML = `<div class="row note mono" style="font-size:11px"><span>#</span><span>group (hover for details)</span><span>score (1-17)</span><span></span></div>` +
-      sc.map((x, i) => `<div class="row ${i < 5 ? "top" : ""}" title="${x.g}: top supplier ${x.top} ${x.share}% · HHI ${x.hhi} · swing ±${x.var.toFixed(0)}% · forecast error ${x.err.toFixed(1)}%"><span class="mono note">${i + 1}</span>
+      sc.map((x, i) => `<div class="row ${i < 5 ? "top" : ""}" style="--r:${i}" title="${x.g}: top supplier ${x.top} ${x.share}% · HHI ${x.hhi} · swing ±${x.var.toFixed(0)}% · forecast error ${x.err.toFixed(1)}%"><span class="mono note">${i + 1}</span>
       <span class="nm">${x.g}</span><div class="bar2"><i style="width:${(x.s / 17 * 100).toFixed(1)}%"></i></div><span class="mono">${x.s.toFixed(2)}</span></div>`).join(""); };
   ids.forEach(i => document.getElementById(i).oninput = draw); draw();
 }
@@ -1022,6 +1052,38 @@ let cur = 0, built = new Set(), notesOn = false;
 function buildSlide(s) {
   s.querySelectorAll("canvas").forEach(cv => { if (charts[cv.id]) return; const fn = builders[cv.id]; if (fn) { charts[cv.id] = fn(cv); addLegend(cv.id); } });
 }
+/* stagger order: every animated part gets its position in the slide */
+document.querySelectorAll(".slide").forEach(sl => {
+  let k = 0;
+  [...sl.children].forEach(ch => {
+    if (ch.matches("template, .hero")) return;
+    if (ch.matches(".body, .events")) [...ch.children].forEach(c => c.style.setProperty("--i", ++k));
+    else ch.style.setProperty("--i", k++);
+  });
+});
+const reduceMotion = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+function countUp(sl) {                       // big numbers count up from zero, keeping their own text format
+  sl.querySelectorAll(".stat .n").forEach(el => {
+    const txt = el.dataset.final || el.textContent; el.dataset.final = txt;
+    const m = txt.match(/^(\D*?)(\d+(?:\.\d+)?)(.*)$/);
+    if (!m || /→|-|of|\//.test(txt) || reduceMotion()) { el.textContent = txt; return; }
+    const [, pre, num, post] = m, end = parseFloat(num), dec = (num.split(".")[1] || "").length, t0 = performance.now();
+    const step = t => { const p = Math.min(1, (t - t0) / 900), v = end * (1 - Math.pow(1 - p, 3));
+      el.textContent = pre + v.toFixed(dec) + post; if (p < 1) requestAnimationFrame(step); else el.textContent = txt; };
+    requestAnimationFrame(step);
+  });
+}
+let playTimer = null;
+function play(sl) {
+  if (narrow() || document.hidden) return;              // never start an entrance the viewer can't see
+  document.querySelectorAll(".slide.play").forEach(x => x.classList.remove("play"));
+  sl.classList.remove("play"); void sl.offsetWidth; sl.classList.add("play");
+  clearTimeout(playTimer);
+  playTimer = setTimeout(() => sl.classList.remove("play"), 3200);   // safety net: everything ends fully visible
+  countUp(sl);
+  sl.querySelectorAll("canvas").forEach(cv => { const ch = charts[cv.id]; if (ch && !reduceMotion()) { ch.reset(); ch.update(); } });
+}
+document.addEventListener("visibilitychange", () => { if (document.hidden) document.querySelectorAll(".slide.play").forEach(x => x.classList.remove("play")); });
 function go(i, push = true) {
   cur = Math.max(0, Math.min(slides.length - 1, i));
   slides.forEach((s, j) => s.classList.toggle("active", narrow() || j === cur));
@@ -1030,6 +1092,7 @@ function go(i, push = true) {
   const who = slides[cur].dataset.who; document.getElementById("who").textContent = who === "All" ? "All presenters" : `Presenter: ${who}`;
   const n = slides[cur].querySelector(".notes-src"); document.getElementById("notes").innerHTML = n ? n.innerHTML : "";
   if (push) { try { history.replaceState(null, "", "#slide-" + (cur + 1)); } catch (e) {} }
+  play(slides[cur]);
   sail();
 }
 function fit() {
@@ -1065,8 +1128,8 @@ document.querySelectorAll(".hero").forEach(h => {
       <rect x="430" y="120" width="26" height="120"/><rect x="462" y="90" width="20" height="150"/><path d="M490 240 L490 70 Q504 40 518 70 L518 240 Z"/>
       <rect x="526" y="135" width="30" height="105"/><rect x="562" y="105" width="18" height="135"/><path d="M588 240 L588 120 L612 96 L636 120 L636 240 Z"/>
       <rect x="644" y="150" width="24" height="90"/><rect x="674" y="128" width="20" height="112"/><rect x="700" y="160" width="40" height="80"/></g>
-    <g transform="translate(40 120) scale(1.05)">${shipSVG(3, 15)}</g>
-    <path d="M0 262 Q20 252 40 262 T80 262 T120 262 T160 262 T200 262 T240 262 T280 262 T320 262 T360 262 T400 262 T440 262 T480 262 T520 262 T560 262 T600 262 T640 262 T680 262 T720 262 T760 262 L760 300 L0 300 Z" style="fill:var(--sea)"/>
+    <g transform="translate(40 120) scale(1.05)"><g class="ship-g">${shipSVG(3, 15)}</g></g>
+    <path class="waves" d="M0 262 Q20 252 40 262 T80 262 T120 262 T160 262 T200 262 T240 262 T280 262 T320 262 T360 262 T400 262 T440 262 T480 262 T520 262 T560 262 T600 262 T640 262 T680 262 T720 262 T760 262 L760 300 L0 300 Z" style="fill:var(--sea)"/>
     <path d="M0 276 Q20 268 40 276 T80 276 T120 276 T160 276 T200 276 T240 276 T280 276 T320 276 T360 276 T400 276 T440 276 T480 276 T520 276 T560 276 T600 276 T640 276 T680 276 T720 276 T760 276 L760 300 L0 300 Z" style="fill:var(--water)"/></svg>`;
 });
 function sail() { const p = slides.length > 1 ? cur / (slides.length - 1) : 0;
