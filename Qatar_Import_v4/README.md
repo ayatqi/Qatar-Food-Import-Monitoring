@@ -16,6 +16,55 @@ The project follows the course lifecycle (Lectures 02 and 11). This README and t
 | 6 Model · 7 Evaluate on validation | `04_model_validate.ipynb` | `outputs/experiment_log.csv`, `validation_results.csv`, `frozen_choice.json` |
 | 7 Final test · 8 Deploy · 9 Monitor | `05_test_deploy_monitor.ipynb` | `outputs/test_results_2025.csv`, `watch_list.csv`, `forecast_2026_03.csv` |
 
+## Setup and how to run
+
+### Folder layout
+```
+Qatar_Import_v4/
+├── data/raw/          the three portal files (included, about 175 MB)
+├── data/processed/    built by Notebooks 01-03
+├── notebooks/         01 to 05, run in order
+├── outputs/           results tables and frozen_choice.json
+├── figures/           charts saved by the notebooks
+├── src/helpers.py     metrics, walk-forward loop, chart style
+└── requirements.txt
+```
+
+### 1. Get the code and data
+```bash
+git clone https://github.com/ayatqi/Qatar-Food-Import-Monitoring.git
+cd Qatar-Food-Import-Monitoring/Qatar_Import_v4
+```
+The three raw files are already in `data/raw/`, so nothing needs to be downloaded. If a file is missing, download it from the links in the table under Stages 2 and 3 and save it there with the same name.
+
+### 2. Create a Python environment
+Python 3.13 or newer is needed (tested with Python 3.14.7). A virtual environment keeps the package versions separate from other projects:
+
+```bash
+python -m venv .venv
+```
+Activate it:
+- Windows (PowerShell): `.venv\Scripts\Activate.ps1`
+- macOS / Linux: `source .venv/bin/activate`
+
+### 3. Install the packages
+```bash
+pip install -r requirements.txt
+```
+This installs the tested versions of pandas, NumPy, Matplotlib, scikit-learn and XGBoost, plus `ipykernel` so the notebooks can run in Jupyter or VS Code.
+
+### 4. Run the notebooks
+Open the `notebooks/` folder in Jupyter or VS Code, select the `.venv` kernel, and run the notebooks in order: **01 → 02 → 03 → 04 → 05**. Each notebook reads the files the one before it saved.
+
+- Run each notebook from inside `notebooks/` (the default in Jupyter and VS Code): the paths are relative (`../data`, `../outputs`) and `src/helpers.py` is loaded with `sys.path.append("../src")`.
+- Run time: 01 and 02 about 1 minute each, 03 a few seconds, 04 about 30 to 40 minutes (9 windows, tuning, XGBoost), 05 about 1 to 3 minutes.
+- The processed data and outputs are also in the repository, so a single notebook can be opened and read without running the ones before it.
+
+### Reproducibility
+- Random seeds are fixed (`SEED = 42` in `src/helpers.py`), so every run gives the same numbers.
+- XGBoost is part of the requirements (the report compares it); if it is missing, Notebooks 04 and 05 skip it instead of failing. It runs on one thread, so its results are the same on every computer.
+- Every model choice in Notebook 04 uses data up to December 2024 only; Notebook 05 reads every choice from `outputs/frozen_choice.json` and scores 2025 once.
+
 ## Stage 1: Frame
 Qatar imports most of its food. If a food group comes mainly from one or two countries, a problem there can quickly reduce what reaches the market, as the 2017 blockade showed.
 
@@ -128,29 +177,6 @@ Monitoring Priority Score = average rank of supplier concentration (HHI, 2025), 
 | **Maryam Alkhaldi** | **Seasonal baseline, simple rules and Linear Regression** (Notebook 04, 6.1 and 6.2) |
 | **Haleema Sadia** | **Gradient Boosting and XGBoost** (Notebook 04, 6.4a and 6.4b) |
 | Shared | **Loading, cleaning, food-group choice and EDA:** Ayat built the first version; Maryam extended and refined it and combined both versions into the final notebooks. Also framing, features, the training-window experiment, evaluation, watch list, deployment and monitoring |
-
-## Setup and how to run
-```
-Qatar_Import_v4/
-├── data/raw/          the three portal files (included)
-├── data/processed/    built by Notebooks 01-03
-├── notebooks/         01 to 05, run in order
-├── outputs/           results tables and frozen_choice.json
-├── figures/           charts saved by the notebooks
-├── src/helpers.py     metrics, walk-forward loop, chart style
-└── requirements.txt
-```
-
-1. Python 3.13 or newer (tested with 3.14). Install the packages:
-   ```bash
-   pip install -r requirements.txt
-   ```
-2. Open the notebooks in Jupyter or VS Code (`ipykernel` is in the requirements) and run them in order: **01 → 02 → 03 → 04 → 05**. Each notebook reads the files the one before it saved.
-3. Run time: 01 and 02 about 1 minute each, 03 a few seconds, 04 about 30 to 40 minutes (9 windows, tuning, XGBoost), 05 about 1 to 3 minutes.
-
-- Random seeds are fixed (`SEED = 42` in `src/helpers.py`), so every run gives the same numbers.
-- XGBoost is part of the requirements (the report compares it); if it is missing, Notebooks 04 and 05 skip it instead of failing. It runs on one thread, so its results are the same on every computer.
-- Every model choice in Notebook 04 uses data up to December 2024 only; Notebook 05 reads every choice from `outputs/frozen_choice.json` and scores 2025 once.
 
 ## Use of generative AI
 As required by the course brief, we acknowledge that we used **Claude (Anthropic)**, a generative AI assistant, during this project. We used it to:
